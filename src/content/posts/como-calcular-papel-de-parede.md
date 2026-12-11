@@ -39,6 +39,8 @@ Uma conta boa depende de medidas boas. Antes de abrir a calculadora, separe uma 
 
 Meça duas vezes. Um erro de 5 cm na altura pode mudar o número de tiras por rolo.
 
+Em reformas que envolvem a construção de novas paredes, o cálculo dos materiais começa antes da escolha dos revestimentos. Além de medir a superfície para determinar a quantidade de papel de parede, pode ser necessário calcular [quantos tijolos por metro quadrado](https://medecasa.com.br/quantos-tijolos-por-metro-quadrado/) serão utilizados na alvenaria, considerando o tipo de peça, as juntas de assentamento e as perdas previstas durante a execução.
+
 ## Como calcular papel de parede pelo método das tiras
 
 ![Homem em cima de uma escada alinhando uma tira vertical de papel de parede texturizado ao lado de uma parede azul](../../assets/posts/como-calcular-papel-de-parede/como-calcular-papel-de-parede.jpg)
