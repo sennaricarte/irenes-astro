@@ -11,8 +11,8 @@ import { GTM_ID, measurementEnabled } from '../lib/measurement';
  * - Consent Mode v2 com defaults "denied" antes de qualquer tag;
  * - GTM só é carregado depois do aceite (ou em visitas seguintes com
  *   aceite já registrado);
- * - recusa/revogação não carrega o GTM, apaga cookies _ga*/_gid/_gat*
- *   e interrompe os eventos;
+ * - recusa/revogação não carrega o GTM, apaga os cookies de medição
+ *   (_ga, _gid, _gat e variações) e interrompe os eventos;
  * - eventos dataLayer só disparam com consentimento aceito:
  *   click_outbound, click_share e click_email;
  * - o botão "Privacidade e cookies" do rodapé (data-consent-open)
