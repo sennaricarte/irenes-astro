@@ -6,7 +6,7 @@ pubDate: "2026-04-20T18:00:08.647+00:00"
 category: "skincare"
 tags: []
 heroImage: ../../assets/posts/quanto-custa-limpeza-de-pele-profissional/quanto-custa-uma-limpeza-de-pele-profissional-o-guia-completo-para-sua-pele-radi.jpg
-heroAlt: "Quanto Custa uma Limpeza de Pele Profissional? O Guia Completo para Sua Pele Radiante"
+heroAlt: "Limpeza de pele profissional em clínica de estética"
 originalUrl: "https://irenes.com.br/quanto-custa-limpeza-de-pele-profissional"
 ---
 **Resposta rápida: Quanto custa uma limpeza de pele profissional?**

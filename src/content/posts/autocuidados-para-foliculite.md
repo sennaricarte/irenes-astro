@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/autocuidados-para-foliculite/autocuidados-para-foliculite.jpg
-heroAlt: "Autocuidados para Foliculite: 5 Dicas que Funcionam"
+heroAlt: "Cuidados com a pele para aliviar a foliculite"
 originalUrl: "https://irenes.com.br/autocuidados-para-foliculite"
 noindex: true
 ---

@@ -13,7 +13,7 @@ tags:
   - "paleta-de-cores"
   - "texturas"
 heroImage: ../../assets/posts/decoracao-de-interiores/decoracao-de-interiores.jpg
-heroAlt: "Decoração de interiores: Guia essencial para transformar seu lar com paleta, luz e conforto"
+heroAlt: "Ambiente residencial decorado com paleta e iluminação harmoniosas"
 originalUrl: "https://irenes.com.br/decoracao-de-interiores"
 ---
 A **decoração de interiores** vai muito além de estética: ela organiza espaços, define rotinas e promove bem-estar. Ao planejar a transformação de um cômodo, é fundamental considerar a **paleta de cores**, a **iluminação**, o **mobiliário**, as **texturas** e a funcionalidade. Esses elementos, combinados com bom **planejamento de espaços** e controle de **orçamento**, tornam qualquer projeto viável e duradouro.

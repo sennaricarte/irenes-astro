@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:19:50.461+00:00"
 category: "organizacao-pratica"
 tags: []
 heroImage: ../../assets/posts/guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia/restos-de-comida-na-pia-02.jpg
-heroAlt: "Paz no Ralo: O Guia de Irenes para Nunca Mais Sofrer com Restos de Comida na Pia"
+heroAlt: "Ralo de pia de cozinha protegido de restos de comida"
 originalUrl: "https://irenes.com.br/guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia"
 ---
 O lar é o nosso santuário, e a cozinha é, sem dúvida, o coração da casa. Ela é o centro da nutrição e do convívio. Mas, convenhamos, basta um dia de correria para que aquele temido problema apareça e roube toda a nossa tranquilidade: o acúmulo de **restos de comida que caem na pia** e, inevitavelmente, causam um entupimento.

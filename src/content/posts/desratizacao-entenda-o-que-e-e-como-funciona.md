@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/desratizacao-entenda-o-que-e-e-como-funciona/o-que-e-desratizacao-02.jpg
-heroAlt: "Desratização: Entenda o que é e como funciona"
+heroAlt: "Controle de roedores em ambiente residencial"
 originalUrl: "https://irenes.com.br/desratizacao-entenda-o-que-e-e-como-funciona"
 ---
 Você já se deparou com um rato correndo pela sua casa e sentiu aquele frio na barriga? A infecção por roedores é mais comum do que você imagina, e a desratização é o caminho para se livrar desse problema. Mas o que é desratização, afinal? Neste artigo, vamos desvendar esse mistério! Vamos explorar como funciona esse processo, os métodos disponíveis e dicas valiosas para evitar a presença indesejada desses visitantes. Prepare-se para entender tudo sobre desratização de forma leve e descontraída!

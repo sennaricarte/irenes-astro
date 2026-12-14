@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/autocuidados-para-conjuntivite/autocuidados-para-conjuntivite.jpg
-heroAlt: "Autocuidados para Conjuntivite: 7 Dicas Eficazes"
+heroAlt: "Cuidados caseiros para aliviar os sintomas da conjuntivite"
 originalUrl: "https://irenes.com.br/autocuidados-para-conjuntivite"
 noindex: true
 ---

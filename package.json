@@ -11,6 +11,7 @@
     "build": "astro build",
     "postbuild": "node scripts/check-fresh-dates.mjs && pagefind --site dist",
     "preview": "astro preview",
+    "check:links": "node scripts/check-internal-links.mjs",
     "astro": "astro",
     "extract": "node scripts/extract-site.mjs",
     "extract:apply": "node scripts/extract-site.mjs --apply"

@@ -6,7 +6,7 @@ pubDate: "2026-06-30T17:56:27.514267+00:00"
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/hidrojateamento-de-tubulacoes-guia-completo/photo-1581578731548-c64695cc6952.jpg
-heroAlt: "Hidrojateamento de Tubulações: O Guia Completo para Limpar Canos sem Quebrar Paredes"
+heroAlt: "Limpeza de tubulação com hidrojateamento"
 originalUrl: "https://irenes.com.br/hidrojateamento-de-tubulacoes-guia-completo"
 ---
 **Resposta rápida: o que é hidrojateamento de tubulações?**

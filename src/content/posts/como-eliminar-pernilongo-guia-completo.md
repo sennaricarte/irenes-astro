@@ -6,7 +6,7 @@ pubDate: "2026-04-23T20:13:30.039+00:00"
 category: "rotinas-e-limpeza"
 tags: []
 heroImage: ../../assets/posts/como-eliminar-pernilongo-guia-completo/como-eliminar-pernilongos-guia-completo-para-um-lar-de-paz-e-harmonia.jpg
-heroAlt: "Como Eliminar Pernilongos: Guia Completo para um Lar de Paz e Harmonia"
+heroAlt: "Proteção contra pernilongos dentro de casa"
 originalUrl: "https://irenes.com.br/como-eliminar-pernilongo-guia-completo"
 ---
 **Resposta rápida: Como eliminar pernilongos?**

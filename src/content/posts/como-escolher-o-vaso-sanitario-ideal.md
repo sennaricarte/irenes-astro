@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:18:39.935+00:00"
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/como-escolher-o-vaso-sanitario-ideal/como-escolher-o-vaso-sanitario-ideal.jpg
-heroAlt: "Como Escolher o Vaso Sanitário Ideal: Alinhando Design, Conforto e Paz no seu Banheiro"
+heroAlt: "Vaso sanitário em banheiro residencial"
 updatedDate: 2026-11-11
 originalUrl: "https://irenes.com.br/como-escolher-o-vaso-sanitario-ideal"
 ---

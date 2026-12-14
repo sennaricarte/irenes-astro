@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/dedetizacao-de-baratas/dedetizacao-de-baratas.jpg
-heroAlt: "Dedetização de Baratas: Guia Completo para Recuperar a Paz e a Harmonia do Seu Lar"
+heroAlt: "Dedetização residencial contra baratas"
 originalUrl: "https://irenes.com.br/dedetizacao-de-baratas"
 ---
 Aqui no Irenes, acreditamos que o verdadeiro bem-estar começa de dentro para fora e se reflete no seu ambiente. E vamos combinar: **nada tira mais a nossa paz e a sensação de harmonia do lar do que a visita indesejada de uma barata**, não é mesmo? A gente sabe que essa pequena criatura é capaz de causar um estresse gigantesco, daqueles que desorganizam a mente e a casa.

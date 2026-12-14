@@ -63,7 +63,7 @@ const navLink = (href: string) =>
 						<a
 							href={item.href}
 							aria-current={isCurrent(item.href) ? 'page' : undefined}
-							class:list={['px-3 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background', navLink(item.href)]}
+							class:list={['px-3 py-3 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background', navLink(item.href)]}
 						>
 							{item.label}
 						</a>
@@ -79,13 +79,13 @@ const navLink = (href: string) =>
 				<input id="busca" class="h-9 w-44 bg-primary-inset py-2 pl-9 pr-4 text-xs text-primary-foreground placeholder:text-primary-foreground/80 focus-visible:w-56 focus-visible:bg-background focus-visible:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background" type="search" name="q" placeholder="Buscar..." />
 			</form>
 			<div class="ml-auto flex items-center gap-1 md:hidden">
-				<button class="inline-flex h-9 w-9 items-center justify-center text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background" type="button" popovertarget="busca" aria-label="Abrir busca">
+				<button class="inline-flex h-11 w-11 items-center justify-center text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background" type="button" popovertarget="busca" aria-label="Abrir busca">
 					<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 						<circle cx="11" cy="11" r="8"></circle>
 						<path d="m21 21-4.3-4.3"></path>
 					</svg>
 				</button>
-				<button class="inline-flex h-9 w-9 items-center justify-center text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background" type="button" popovertarget="menu" aria-label="Abrir menu">
+				<button class="inline-flex h-11 w-11 items-center justify-center text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background" type="button" popovertarget="menu" aria-label="Abrir menu">
 					<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 						<line x1="4" x2="20" y1="12" y2="12"></line>
 						<line x1="4" x2="20" y1="6" y2="6"></line>
@@ -111,7 +111,7 @@ const navLink = (href: string) =>
 								href={item.href}
 								aria-current={isCurrent(item.href) ? 'page' : undefined}
 								class:list={[
-									'block px-3 py-2 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+									'block px-3 py-3 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
 									isCurrent(item.href) ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-secondary',
 								]}
 							>

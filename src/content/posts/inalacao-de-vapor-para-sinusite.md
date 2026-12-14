@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/inalacao-de-vapor-para-sinusite/inalacao-de-vapor-para-sinusite-03.jpg
-heroAlt: "Inalação de vapor para sinusite: guia completo, seguro e com aditivos naturais para aliviar a congestão rapidamente"
+heroAlt: "Inalação de vapor para aliviar a congestão nasal"
 originalUrl: "https://irenes.com.br/inalacao-de-vapor-para-sinusite"
 noindex: true
 ---

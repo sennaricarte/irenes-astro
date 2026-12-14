@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/o-que-e-hidratacao-capilar-o-ritual-de-paz-e-brilho-que-seu-cabelo-merece/o-que-e-hidratacao-capilar-02.jpg
-heroAlt: "O Que é Hidratação Capilar? O Ritual de Paz e Brilho que Seu Cabelo Merece"
+heroAlt: "Hidratação capilar para cabelos com brilho"
 originalUrl: "https://irenes.com.br/o-que-e-hidratacao-capilar-o-ritual-de-paz-e-brilho-que-seu-cabelo-merece"
 ---
 Olá! Seja muito bem-vinda ao Irenes.com.br, o seu refúgio de inspiração onde o autocuidado e a harmonia se encontram.

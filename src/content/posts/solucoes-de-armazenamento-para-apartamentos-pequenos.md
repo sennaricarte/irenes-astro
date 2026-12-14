@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/solucoes-de-armazenamento-para-apartamentos-pequenos/apartamento-pequeno-scaled.jpg
-heroAlt: "Soluções de Armazenamento para Apartamentos Pequenos"
+heroAlt: "Soluções de armazenamento em apartamento pequeno"
 originalUrl: "https://irenes.com.br/solucoes-de-armazenamento-para-apartamentos-pequenos"
 ---
 Você já se sentiu apertada em seu apartamento pequeno, cercado por móveis e objetos que parecem dominar o espaço? Não se preocupe! Transformar pequenos ambientes em lugares funcionais e estilosos é possível com algumas soluções de armazenamento inteligentes.

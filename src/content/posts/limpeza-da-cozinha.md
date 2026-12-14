@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/limpeza-da-cozinha/limpeza-de-cozinh.jpg
-heroAlt: "Limpeza da Cozinha: O Segredo de Vó para Tirar o Cheiro de Gordura sem Esforço"
+heroAlt: "Limpeza de cozinha para remover gordura e odores"
 originalUrl: "https://irenes.com.br/limpeza-da-cozinha"
 ---
 A cozinha é o coração da casa, mas também pode ser um verdadeiro campo de batalha contra a gordura e os odores indesejados. Quem nunca se deparou com aquele cheirinho persistente que parece ter tomado conta do ambiente após uma fritura? Calma! A sabedoria popular tem seus truques infalíveis para deixar sua cozinha limpa e fresquinha sem muito esforço. Vamos explorar juntos as melhores dicas e segredos da vovó para tornar essa tarefa bem mais leve. Prepare-se para transformar seu espaço em um lugar acolhedor novamente!

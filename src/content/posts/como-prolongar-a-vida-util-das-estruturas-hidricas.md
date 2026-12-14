@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:17:45.669+00:00"
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/como-prolongar-a-vida-util-das-estruturas-hidricas/como-prolongar-a-vida-util-das-estruturas-hidricas-02.jpg
-heroAlt: "Guia de Cuidados: Como Prolongar a Vida Útil das Estruturas Hídricas da sua Casa"
+heroAlt: "Manutenção das instalações hidráulicas da casa"
 originalUrl: "https://irenes.com.br/como-prolongar-a-vida-util-das-estruturas-hidricas"
 ---
 Manter a paz no lar vai muito além de uma decoração bonita ou uma rotina de skincare relaxante. Existe uma "beleza invisível" que garante que tudo flua em harmonia: o bom funcionamento das **estruturas hídricas**.

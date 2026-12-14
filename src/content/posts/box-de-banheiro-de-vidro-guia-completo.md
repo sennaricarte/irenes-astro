@@ -6,7 +6,7 @@ pubDate: "2026-06-25T21:57:36.272037+00:00"
 category: "banheiro"
 tags: []
 heroImage: ../../assets/posts/box-de-banheiro-de-vidro-guia-completo/photo-1552321554-5fefe8c9ef14.jpg
-heroAlt: "Box de Banheiro de Vidro: Guia Completo para Escolher, Instalar e Cuidar com Elegância"
+heroAlt: "Box de vidro em banheiro residencial"
 originalUrl: "https://irenes.com.br/box-de-banheiro-de-vidro-guia-completo"
 ---
 ## Resposta Rápida

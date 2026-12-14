@@ -7,7 +7,7 @@ updatedDate: 2026-11-11
 category: "organizacao-pratica"
 tags: []
 heroImage: ../../assets/posts/organizacao-mudanca-casa/organizacao-mudanca-casa-02.jpg
-heroAlt: "Mudança Sem Caos: O Guia Completo para Organizar seu Novo Lar com Paz"
+heroAlt: "Caixas organizadas durante uma mudança de casa"
 originalUrl: "https://irenes.com.br/organizacao-mudanca-casa"
 ---
 Mudar de casa é muito mais do que transportar móveis de um endereço para outro. É o fechamento de um ciclo e o nascimento de novas possibilidades. No entanto, sabemos que o processo de [**mudanças**](https://nakamuramudancas.com.br/) pode ser um dos eventos mais estressantes da vida se não houver um método claro.

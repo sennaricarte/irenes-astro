@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/como-lavar-sua-caixa-dagua/limpeza-eficiente-da-sua-caixa-dagua.jpg
-heroAlt: "Como Lavar Sua Caixa D'água: Passo a passo"
+heroAlt: "Limpeza interna de caixa d’água residencial"
 originalUrl: "https://irenes.com.br/como-lavar-sua-caixa-dagua"
 ---
 Você já parou para pensar na importância da limpeza de caixa d'água? Se a sua resposta for não, é melhor você prestar atenção! Essa tarefa pode parecer chata e sem graça, mas é fundamental para garantir que a água que chega até você seja saudável e livre de impurezas. Imagina só tomar um copo d'água turva ou cheia de sujeira? Não dá, né?

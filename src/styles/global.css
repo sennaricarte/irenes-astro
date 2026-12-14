@@ -23,7 +23,7 @@
 	--color-accent: hsl(326 35% 47%);
 	--color-accent-foreground: hsl(0 0% 100%);
 	--color-border: hsl(0 0% 90%);
-	--color-ring: hsl(330 46% 68%);
+	--color-ring: hsl(326 50% 40%); /* foco visível: 6,6:1 sobre --color-background (WCAG pede 3:1) */
 	--color-hero-panel: hsl(326 35% 47% / 0.05);
 
 	--radius-card: 0.75rem;

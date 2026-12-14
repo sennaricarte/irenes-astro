@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:16:50.505+00:00"
 category: "organizacao-pratica"
 tags: []
 heroImage: ../../assets/posts/rotina-de-limpeza-de-casa/rotina-de-limpeza-de-casa-scaled.jpg
-heroAlt: "Rotina de Limpeza de Casa: O Checklist Definitivo para uma Casa Impecável"
+heroAlt: "Rotina de limpeza dos ambientes da casa"
 originalUrl: "https://irenes.com.br/rotina-de-limpeza-de-casa"
 ---
 Manter a casa limpa pode parecer uma tarefa monumental, não é mesmo? Com a correria do dia a dia, muitas vezes acabamos deixando de lado aquela faxina que estava na lista de afazeres. Mas e se eu te disser que criar um cronograma de limpeza doméstica pode transformar essa missão em uma atividade muito mais leve? Imagine ter uma rotina organizada e eficiente para deixar cada cantinho da sua casa impecável!  

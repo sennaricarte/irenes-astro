@@ -1,46 +1,79 @@
-# Astro Starter Kit: Minimal
+# Irenes
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+Portal editorial de beleza, casa e decoração — [irenes.com.br](https://irenes.com.br/).
+Site estático em Astro, publicado na Vercel. Sem empresa local, sem formulário e
+sem newsletter: a conversão do portal é leitura, compartilhamento e clique em
+link comercial sinalizado.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Stack
 
-## 🚀 Project Structure
+- [Astro](https://astro.build) 7 (saída estática, JS público quase zero)
+- Tailwind CSS 4, Pagefind (busca interna gerada no build)
+- Conteúdo em Markdown (`src/content/posts/`, `src/content/paginas/`),
+  categorias e tags em `src/content/categorias.json` / `tags.json`
+- `middleware.ts` (edge): 410 para padrões do WordPress legado e redirect
+  sem query para `?categoria=<slug>`
+- Redirects legados em `vercel.json`
 
-Inside of your Astro project, you'll see the following folders and files:
+## Comandos
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+| Comando | Ação |
+| :-- | :-- |
+| `pnpm install` | Instala dependências |
+| `pnpm dev` | Servidor local em `localhost:4321` |
+| `pnpm build` | Build de produção em `./dist/` (com as travas abaixo) |
+| `pnpm preview` | Pré-visualiza o build local |
+| `pnpm check:links` | Confere links internos do `dist/` (rode após o build) |
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Travas de build
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+O `pnpm build` falha se algo sair do padrão — é a rede de qualidade do projeto,
+reforçada pelo CI (`.github/workflows/ci.yml`: install + build + links internos
+em todo PR e push na `main`).
 
-Any static assets, like images, can be placed in the `public/` directory.
+- **prebuild**: home fora de noindex; todo link externo de post classificado em
+  `src/data/outbound-rel.json`; posts novos válidos (categoria/tag existentes,
+  `description` ≤ 160, capa no disco, data não futura); redirects consistentes;
+  imagens OG geradas.
+- **postbuild**: datas frescas coerentes e índice do Pagefind.
 
-## 🧞 Commands
+## Publicar um post
 
-All commands are run from the root of the project, from a terminal:
+Passo a passo completo em [`PUBLICAR.md`](PUBLICAR.md). Resumo: Markdown em
+`src/content/posts/<slug>.md`, capa com `heroAlt` descritivo (nunca igual ao
+título), links externos mapeados antes do build e `pnpm build` verde.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## Rotina editorial recomendada
 
-## 👀 Want to learn more?
+> Rotina sugerida para manter o portal vivo e confiável — ajuste a cadência à
+> disponibilidade real; o importante é a regularidade e as revisões datadas.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- **Cadência**: 1 post novo ou 1 revisão substantiva por semana, priorizando
+  temas com demanda comprovada no Search Console (casa/desentupimento, beleza,
+  decoração) e os clusters que já têm páginas fortes.
+- **`updatedDate`/`lastmod` só com mudança substantiva**: corrigir preço,
+  método, segurança ou estrutura. Trocar uma vírgula não é atualização — data
+  falsa ensina o Google a ignorar o sinal.
+- **Preços com fonte e data**: todo preço publicado cita a fonte e a data de
+  consulta no texto. Revisão trimestral dos posts de preço (começando pelo
+  montador de móveis): reconsultar as fontes, atualizar valores e a data, ou
+  remover o que não der para confirmar.
+- **Checklist de post novo**:
+  - [ ] `title`/`description` dentro das travas, sem superlativo ("infalível",
+        "definitivo") e fiéis ao conteúdo;
+  - [ ] link comercial? Cadastrar em `src/data/outbound-rel.json` como
+        `sponsored` (o aviso de transparência aparece sozinho no topo);
+  - [ ] seção visível "Perguntas Frequentes" com perguntas reais (gera o
+        FAQPage automaticamente);
+  - [ ] `heroAlt` descritivo da imagem, diferente do título;
+  - [ ] links internos contextuais para o cluster do tema (só páginas
+        indexáveis), diferenciando intenções vizinhas;
+  - [ ] claims de saúde/segurança qualificados e, quando possível, com fonte;
+  - [ ] `pnpm build` verde antes do commit.
+- **Decisões em aberto** (não mexer sem decidir): os 7 pilares vazios
+  (`/pilar/*`, hoje noindex e fora da navegação — preencher ou despublicar) e a
+  tag `orcamento` (noindex e fora do sitemap — manter ou enriquecer para
+  reindexar).
 
 ## Medição e consentimento (GTM/GA4)
 

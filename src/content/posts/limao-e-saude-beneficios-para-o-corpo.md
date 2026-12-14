@@ -6,7 +6,7 @@ pubDate: "2026-09-04T16:21:31.607356+00:00"
 category: "bem-estar"
 tags: []
 heroImage: ../../assets/posts/limao-e-saude-beneficios-para-o-corpo/uploads-pexels-1835324-4090363.jpg
-heroAlt: "Limão e Saúde: 10 Benefícios da Fruta para o Corpo e a Rotina Diária"
+heroAlt: "Limões frescos como parte de uma alimentação saudável"
 originalUrl: "https://irenes.com.br/limao-e-saude-beneficios-para-o-corpo"
 noindex: true
 ---
