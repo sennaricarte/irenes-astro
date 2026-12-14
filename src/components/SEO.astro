@@ -2,7 +2,8 @@
 interface Props {
 	title: string;
 	description: string;
-	canonical: string;
+	// Opcional: a página 404 não declara canonical (ruído para o índice).
+	canonical?: string;
 	image?: string;
 	imageAlt?: string;
 	type?: 'website' | 'article';
@@ -23,7 +24,11 @@ const {
 	modifiedTime,
 } = Astro.props;
 
-const canonicalUrl = canonical.endsWith('/') ? canonical : `${canonical}/`;
+const canonicalUrl = canonical
+	? canonical.endsWith('/')
+		? canonical
+		: `${canonical}/`
+	: undefined;
 const robots = noindex ? 'noindex, follow' : 'index, follow';
 const imageUrl = image || new URL('/og-default.jpg', Astro.site).href;
 const resolvedAlt = image ? imageAlt || title : 'Irenes';
@@ -31,15 +36,16 @@ const resolvedAlt = image ? imageAlt || title : 'Irenes';
 
 <title>{title}</title>
 <meta name="description" content={description} />
-<link rel="canonical" href={canonicalUrl} />
+{canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
 <meta name="robots" content={robots} />
 <meta name="google-site-verification" content="zylEfgnIV3HHmLUbj-NRU-qvrODw9Kuuiv7XXXUh7k8" />
+<link rel="alternate" type="application/rss+xml" title="Irenes — RSS" href="/rss.xml" />
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:site_name" content="Irenes" />
 <meta property="og:type" content={type} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:url" content={canonicalUrl} />
+{canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
 <meta property="og:image" content={imageUrl} />
 <meta property="og:image:alt" content={resolvedAlt} />
 <meta property="og:image:width" content="1200" />

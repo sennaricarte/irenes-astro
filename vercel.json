@@ -1,145 +1,24 @@
 {
-	"trailingSlash": true,
-	"redirects": [
-		{
-			"source": "/sitemap.xml",
-			"destination": "/sitemap-index.xml",
-			"permanent": true
-		},
-		{
-			"source": "/como-encontrar-mao-de-obra-especializada-manutencao-residencia/",
-			"destination": "/contratacao-sem-stress-guia-profissionais-confianca/",
-			"permanent": true
-		},
-		{
-			"source": "/",
-			"has": [
-				{
-					"type": "query",
-					"key": "categoria",
-					"value": "(?<valor>.+)"
-				}
-			],
-			"destination": "/categoria/:valor/",
-			"permanent": true
-		},
-		{
-			"source": "/index.htm",
-			"destination": "/",
-			"permanent": true
-		},
-		{
-			"source": "/aquecedor-a-gas-o-segredo-para-o-banho-de-hotel-e-a-paz-no-seu-lar/",
-			"destination": "/aquecedor-a-gas/",
-			"permanent": true
-		},
-		{
-			"source": "/decoracao-de-interiores-guia-essencial-para-transformar-seu-lar-com-paleta-luz-e-conforto/",
-			"destination": "/decoracao-de-interiores/",
-			"permanent": true
-		},
-		{
-			"source": "/dedetizacao-de-baratas-guia-completo-para-recuperar-a-paz-e-a-harmonia-do-seu-lar/",
-			"destination": "/dedetizacao-de-baratas/",
-			"permanent": true
-		},
-		{
-			"source": "/dicas-praticas-como-desentupir-caixa-de-gordura/",
-			"destination": "/como-desentupir-caixa-de-gordura/",
-			"permanent": true
-		},
-		{
-			"source": "/dicas-praticas-de-como-desentupir-a-pia-de-cozinha-solucoes-rapidas-e-eficazes/",
-			"destination": "/como-desentupir-a-pia-de-cozinha/",
-			"permanent": true
-		},
-		{
-			"source": "/esgoto-entupido-o-guia-completo-da-irene-para-solucionar-e-prevenir-o-caos-no-seu-lar/",
-			"destination": "/esgoto-entupido-o-guia-completo-da-irene/",
-			"permanent": true
-		},
-		{
-			"source": "/limpeza-da-cozinha-o-segredo-de-vo-para-tirar-o-cheiro-de-gordura-sem-esforco/",
-			"destination": "/limpeza-da-cozinha/",
-			"permanent": true
-		},
-		{
-			"source": "/o-guia-essencial-da-rotina-de-skincare-para-iniciantes-manha-e-noite/",
-			"destination": "/o-guia-essencial-da-rotina-de-skincare/",
-			"permanent": true
-		},
-		{
-			"source": "/paz-no-ralo-o-guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia/",
-			"destination": "/guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia/",
-			"permanent": true
-		},
-		{
-			"source": "/rotina-de-limpeza-de-casa-o-checklist-definitivo-para-uma-casa-impecavel/",
-			"destination": "/rotina-de-limpeza-de-casa/",
-			"permanent": true
-		},
-		{
-			"source": "/vaso-sanitario-entupido-5-metodos-infaliveis-para-recuperar-a-paz-no-seu-banheiro/",
-			"destination": "/vaso-sanitario-entupido/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho/feed/",
-			"destination": "/categoria/:pai/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho/page/:n/",
-			"destination": "/categoria/:pai/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:cat/feed/",
-			"destination": "/categoria/:cat/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:cat/page/:n/",
-			"destination": "/categoria/:cat/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho(skincare|estilos-de-decoracao|organizacao-pratica|rotinas-e-limpeza)/",
-			"destination": "/categoria/:filho/",
-			"permanent": true
-		},
-		{
-			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho(banheiro|bem-estar|financas-do-lar|cabelos|comodos|cozinha|descompressao|dicas|dormir-bem|faca-voce-mesma-diy|lifestyle|maquiagem|plantas-jardins|quarto|sala|skincare-de-noite|tecnologia-do-lar)/",
-			"destination": "/categoria/:pai/",
-			"permanent": true
-		},
-		{
-			"source": "/:slug/feed/",
-			"destination": "/:slug/",
-			"permanent": true
-		}
-	],
 	"headers": [
 		{
-			"source": "/_astro/(.*)",
 			"headers": [
 				{
 					"key": "Cache-Control",
 					"value": "public, max-age=31536000, immutable"
 				}
-			]
+			],
+			"source": "/_astro/(.*)"
 		},
 		{
-			"source": "/pagefind/(.*)",
 			"headers": [
 				{
 					"key": "Cache-Control",
 					"value": "public, max-age=3600"
 				}
-			]
+			],
+			"source": "/pagefind/(.*)"
 		},
 		{
-			"source": "/(.*)",
 			"headers": [
 				{
 					"key": "X-Content-Type-Options",
@@ -149,7 +28,166 @@
 					"key": "Referrer-Policy",
 					"value": "strict-origin-when-cross-origin"
 				}
-			]
+			],
+			"source": "/(.*)"
 		}
-	]
+	],
+	"redirects": [
+		{
+			"destination": "/sitemap-index.xml",
+			"permanent": true,
+			"source": "/sitemap.xml"
+		},
+		{
+			"destination": "/rss.xml",
+			"permanent": true,
+			"source": "/feed"
+		},
+		{
+			"destination": "/rss.xml",
+			"permanent": true,
+			"source": "/feed/"
+		},
+		{
+			"destination": "/formigas-no-meu-jardim-e-agora/",
+			"permanent": true,
+			"source": "/da_casa/animais.htm"
+		},
+		{
+			"destination": "/formigas-no-meu-jardim-e-agora/",
+			"permanent": true,
+			"source": "/da_casa/animais.html"
+		},
+		{
+			"destination": "/formigas-no-meu-jardim-e-agora/",
+			"permanent": true,
+			"source": "/da_casa/animais"
+		},
+		{
+			"destination": "/formigas-no-meu-jardim-e-agora/",
+			"permanent": true,
+			"source": "/da_casa/animais/"
+		},
+		{
+			"destination": "/categoria/casa/",
+			"permanent": true,
+			"source": "/da_cozinha"
+		},
+		{
+			"destination": "/categoria/casa/",
+			"permanent": true,
+			"source": "/da_cozinha/"
+		},
+		{
+			"destination": "/categoria/casa/",
+			"permanent": true,
+			"source": "/da_cozinha.htm"
+		},
+		{
+			"destination": "/categoria/casa/",
+			"permanent": true,
+			"source": "/da_cozinha.html"
+		},
+		{
+			"destination": "/contratacao-sem-stress-guia-profissionais-confianca/",
+			"permanent": true,
+			"source": "/como-encontrar-mao-de-obra-especializada-manutencao-residencia/"
+		},
+		{
+			"destination": "/",
+			"permanent": true,
+			"source": "/index.htm"
+		},
+		{
+			"destination": "/aquecedor-a-gas/",
+			"permanent": true,
+			"source": "/aquecedor-a-gas-o-segredo-para-o-banho-de-hotel-e-a-paz-no-seu-lar/"
+		},
+		{
+			"destination": "/decoracao-de-interiores/",
+			"permanent": true,
+			"source": "/decoracao-de-interiores-guia-essencial-para-transformar-seu-lar-com-paleta-luz-e-conforto/"
+		},
+		{
+			"destination": "/dedetizacao-de-baratas/",
+			"permanent": true,
+			"source": "/dedetizacao-de-baratas-guia-completo-para-recuperar-a-paz-e-a-harmonia-do-seu-lar/"
+		},
+		{
+			"destination": "/como-desentupir-caixa-de-gordura/",
+			"permanent": true,
+			"source": "/dicas-praticas-como-desentupir-caixa-de-gordura/"
+		},
+		{
+			"destination": "/como-desentupir-a-pia-de-cozinha/",
+			"permanent": true,
+			"source": "/dicas-praticas-de-como-desentupir-a-pia-de-cozinha-solucoes-rapidas-e-eficazes/"
+		},
+		{
+			"destination": "/esgoto-entupido-o-guia-completo-da-irene/",
+			"permanent": true,
+			"source": "/esgoto-entupido-o-guia-completo-da-irene-para-solucionar-e-prevenir-o-caos-no-seu-lar/"
+		},
+		{
+			"destination": "/limpeza-da-cozinha/",
+			"permanent": true,
+			"source": "/limpeza-da-cozinha-o-segredo-de-vo-para-tirar-o-cheiro-de-gordura-sem-esforco/"
+		},
+		{
+			"destination": "/o-guia-essencial-da-rotina-de-skincare/",
+			"permanent": true,
+			"source": "/o-guia-essencial-da-rotina-de-skincare-para-iniciantes-manha-e-noite/"
+		},
+		{
+			"destination": "/guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia/",
+			"permanent": true,
+			"source": "/paz-no-ralo-o-guia-de-irenes-para-nunca-mais-sofrer-com-restos-de-comida-na-pia/"
+		},
+		{
+			"destination": "/rotina-de-limpeza-de-casa/",
+			"permanent": true,
+			"source": "/rotina-de-limpeza-de-casa-o-checklist-definitivo-para-uma-casa-impecavel/"
+		},
+		{
+			"destination": "/vaso-sanitario-entupido/",
+			"permanent": true,
+			"source": "/vaso-sanitario-entupido-5-metodos-infaliveis-para-recuperar-a-paz-no-seu-banheiro/"
+		},
+		{
+			"destination": "/categoria/:pai/",
+			"permanent": true,
+			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho/feed/"
+		},
+		{
+			"destination": "/categoria/:pai/",
+			"permanent": true,
+			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho/page/:n/"
+		},
+		{
+			"destination": "/categoria/:cat/",
+			"permanent": true,
+			"source": "/categoria/:cat/feed/"
+		},
+		{
+			"destination": "/categoria/:cat/",
+			"permanent": true,
+			"source": "/categoria/:cat/page/:n/"
+		},
+		{
+			"destination": "/categoria/:filho/",
+			"permanent": true,
+			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho(skincare|estilos-de-decoracao|organizacao-pratica|rotinas-e-limpeza)/"
+		},
+		{
+			"destination": "/categoria/:pai/",
+			"permanent": true,
+			"source": "/categoria/:pai(beleza|casa|decoracao)/:filho(banheiro|bem-estar|financas-do-lar|cabelos|comodos|cozinha|descompressao|dicas|dormir-bem|faca-voce-mesma-diy|lifestyle|maquiagem|plantas-jardins|quarto|sala|skincare-de-noite|tecnologia-do-lar)/"
+		},
+		{
+			"destination": "/:slug/",
+			"permanent": true,
+			"source": "/:slug/feed/"
+		}
+	],
+	"trailingSlash": true
 }
