@@ -1,18 +1,14 @@
 ---
 title: "Entre em Contato"
-description: "Entre em contato com a equipe do Irenes: sugestões, dúvidas sobre os guias e contribuições chegam por e-mail."
+description: "Entre em contato com o Irenes por e-mail: sugestões, dúvidas sobre os guias, correções e contribuições."
 ---
 
-Estamos prontas, vamos conversar.
+## Fale com o Irenes
 
-## Informações de Contato
+Tem sugestões de pauta, dúvidas sobre um guia, encontrou alguma informação desatualizada ou quer contribuir com o portal? Escreva para a gente — o contato é por e-mail, sem formulário.
 
-Tem sugestões, dúvidas ou quer contribuir com nossa comunidade? Escreva para a gente.
-
-### Nos envie um e-mail
+### E-mail
 
 [contato@irenes.com.br](mailto:contato@irenes.com.br)
 
-"O verdadeiro bem-estar começa quando você cuida de si e do ambiente que te cerca."
-
-— Irene Marques
+É também por esse endereço que você pode exercer direitos previstos na LGPD, conforme a [Política de Privacidade](/politica-de-privacidade/), e tratar de autorizações de uso de conteúdo, conforme os [Termos de Serviço](/termos-de-servico/).

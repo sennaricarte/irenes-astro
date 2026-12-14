@@ -164,7 +164,7 @@ Focar na limpeza adequada e usar produtos específicos para acne são as melhore
 
 ## Conclusão
 
-A rotina de skincare para pele oleosa pode parecer desafiadora, mas com as dicas certas, você verá como é possível conquistar uma [pele equilibrada e saudável](https://www.nivea.com.br/dicas/pele/como-cuidar-da-pele-do-corpo?utm_source_platform=GoogleAds&utm_source=google&utm_medium=cpc&utm_campaign=T03_000434&utm_term=CUIDADOS-PELE-CORPO2&utm_content=cheil&gad_source=1&gad_campaignid=21226588987&gbraid=0AAAAAoc9XB6yvQvtyeNoGWHDpalI8-1L2&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEsz5xiW7RmSxkGZ7LqIcED1AzbjkvUM8J2pbKXWsXmmiutdT8C8k-RoCJHIQAvD_BwE). Lembre-se sempre da importância de escolher produtos específicos e seguir os passos adequados ao longo do dia.  
+A rotina de skincare para pele oleosa pode parecer desafiadora, mas com as dicas certas, você verá como é possível conquistar uma [pele equilibrada e saudável](https://www.nivea.com.br/dicas/pele/como-cuidar-da-pele-do-corpo). Lembre-se sempre da importância de escolher produtos específicos e seguir os passos adequados ao longo do dia.  
   
 Adotar hábitos saudáveis também faz toda a diferença: manter uma alimentação balanceada, beber bastante água e dormir bem são aliados na batalha contra a oleosidade. Não esqueça que cada pele é única; o que funciona para um pode não funcionar para outro. Portanto, teste diferentes combinações até encontrar a sua perfeita.  
   

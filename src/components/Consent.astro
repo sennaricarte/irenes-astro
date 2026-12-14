@@ -1,0 +1,258 @@
+---
+import { GTM_ID, measurementEnabled } from '../lib/measurement';
+
+/**
+ * Banner de consentimento LGPD + carregamento do GTM.
+ *
+ * Renderiza SOMENTE quando a medição está ativa (PUBLIC_GTM_ID válido).
+ * Sem ID válido, este componente não emite HTML nem script algum.
+ *
+ * Comportamento com medição ativa:
+ * - Consent Mode v2 com defaults "denied" antes de qualquer tag;
+ * - GTM só é carregado depois do aceite (ou em visitas seguintes com
+ *   aceite já registrado);
+ * - recusa/revogação não carrega o GTM, apaga cookies _ga*/_gid/_gat*
+ *   e interrompe os eventos;
+ * - eventos dataLayer só disparam com consentimento aceito:
+ *   click_outbound, click_share e click_email;
+ * - o botão "Privacidade e cookies" do rodapé (data-consent-open)
+ *   reabre o banner para rever ou revogar a escolha.
+ */
+---
+
+{
+	measurementEnabled && GTM_ID && (
+		<>
+			<div id="consent-banner" class="consent" role="region" aria-label="Consentimento de cookies" hidden>
+				<p class="consent-text">
+					Usamos cookies de medição (Google Tag Manager/Analytics) para entender como o conteúdo é lido. Eles só são
+					ativados com o seu aceite. Saiba mais na{' '}
+					<a href="/politica-de-privacidade/">Política de Privacidade</a>.
+				</p>
+				<div class="consent-actions">
+					<button type="button" id="consent-refuse" class="consent-btn consent-btn-ghost">
+						Recusar
+					</button>
+					<button type="button" id="consent-accept" class="consent-btn consent-btn-solid">
+						Aceitar
+					</button>
+				</div>
+			</div>
+			<script is:inline define:vars={{ gtmId: GTM_ID }}>
+				(function () {
+					var STORAGE_KEY = 'irenes-consent-v1';
+					var banner = document.getElementById('consent-banner');
+					var acceptBtn = document.getElementById('consent-accept');
+					var refuseBtn = document.getElementById('consent-refuse');
+					if (!banner || !acceptBtn || !refuseBtn) return;
+
+					window.dataLayer = window.dataLayer || [];
+					function gtag() {
+						window.dataLayer.push(arguments);
+					}
+					gtag('consent', 'default', {
+						ad_storage: 'denied',
+						ad_user_data: 'denied',
+						ad_personalization: 'denied',
+						analytics_storage: 'denied',
+						functionality_storage: 'denied',
+						personalization_storage: 'denied',
+						security_storage: 'granted',
+						wait_for_update: 500,
+					});
+
+					var state = null;
+					try {
+						state = window.localStorage.getItem(STORAGE_KEY);
+					} catch (e) {
+						state = null;
+					}
+					var gtmLoaded = false;
+
+					function deleteAnalyticsCookies() {
+						var host = window.location.hostname;
+						var domains = ['', host, '.' + host];
+						var parts = host.split('.');
+						if (parts.length > 2) {
+							var root = parts.slice(-2).join('.');
+							domains.push(root, '.' + root);
+						}
+						document.cookie.split(';').forEach(function (pair) {
+							var name = pair.split('=')[0].trim();
+							if (!/^(_ga|_gid|_gat)/.test(name)) return;
+							domains.forEach(function (domain) {
+								document.cookie =
+									name +
+									'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' +
+									(domain ? '; domain=' + domain : '');
+							});
+						});
+					}
+
+					function loadGtm() {
+						if (gtmLoaded) return;
+						gtmLoaded = true;
+						window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+						var script = document.createElement('script');
+						script.async = true;
+						script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+						document.head.appendChild(script);
+					}
+
+					function grant() {
+						state = 'granted';
+						try {
+							window.localStorage.setItem(STORAGE_KEY, state);
+						} catch (e) {}
+						gtag('consent', 'update', {
+							ad_storage: 'granted',
+							ad_user_data: 'granted',
+							ad_personalization: 'granted',
+							analytics_storage: 'granted',
+							functionality_storage: 'granted',
+							personalization_storage: 'granted',
+						});
+						loadGtm();
+						banner.hidden = true;
+					}
+
+					function deny() {
+						state = 'denied';
+						try {
+							window.localStorage.setItem(STORAGE_KEY, state);
+						} catch (e) {}
+						gtag('consent', 'update', {
+							ad_storage: 'denied',
+							ad_user_data: 'denied',
+							ad_personalization: 'denied',
+							analytics_storage: 'denied',
+							functionality_storage: 'denied',
+							personalization_storage: 'denied',
+						});
+						deleteAnalyticsCookies();
+						banner.hidden = true;
+					}
+
+					acceptBtn.addEventListener('click', grant);
+					refuseBtn.addEventListener('click', deny);
+					document.querySelectorAll('[data-consent-open]').forEach(function (el) {
+						el.addEventListener('click', function () {
+							banner.hidden = false;
+							acceptBtn.focus();
+						});
+					});
+
+					if (state === 'granted') {
+						grant();
+					} else if (state === 'denied') {
+						deleteAnalyticsCookies();
+					} else {
+						banner.hidden = false;
+					}
+
+					document.addEventListener(
+						'click',
+						function (event) {
+							if (state !== 'granted') return;
+							var target = event.target;
+							var link = target && target.closest ? target.closest('a[href]') : null;
+							if (!link) return;
+							var href = link.getAttribute('href') || '';
+							if (href.indexOf('mailto:') === 0) {
+								window.dataLayer.push({ event: 'click_email', link_url: href });
+								return;
+							}
+							var share = link.getAttribute('data-share');
+							if (share) {
+								window.dataLayer.push({ event: 'click_share', network: share, link_url: href });
+								return;
+							}
+							var url;
+							try {
+								url = new URL(href, window.location.href);
+							} catch (e) {
+								return;
+							}
+							if (!/^https?:$/.test(url.protocol)) return;
+							if (url.hostname.replace(/^www\./, '') === window.location.hostname.replace(/^www\./, '')) return;
+							var relType = link.getAttribute('data-rel-type');
+							if (!relType) {
+								var rel = (link.getAttribute('rel') || '').split(/\s+/);
+								relType =
+									rel.indexOf('sponsored') !== -1
+										? 'sponsored'
+										: rel.indexOf('nofollow') !== -1
+											? 'nofollow'
+											: 'editorial';
+							}
+							window.dataLayer.push({
+								event: 'click_outbound',
+								link_url: url.href,
+								link_domain: url.hostname,
+								rel_type: relType,
+							});
+						},
+						true,
+					);
+				})();
+			</script>
+			<style>
+				.consent {
+					position: fixed;
+					right: 1rem;
+					bottom: 1rem;
+					left: 1rem;
+					z-index: 70;
+					display: flex;
+					flex-wrap: wrap;
+					align-items: center;
+					gap: 0.75rem 1.25rem;
+					max-width: 44rem;
+					margin-inline: auto;
+					border: 1px solid var(--color-border);
+					background: var(--color-card);
+					color: var(--color-foreground);
+					padding: 1rem 1.25rem;
+					box-shadow: 0 12px 32px rgb(0 0 0 / 0.18);
+				}
+				.consent[hidden] {
+					display: none;
+				}
+				.consent-text {
+					flex: 1 1 18rem;
+					font-size: 0.875rem;
+					line-height: 1.55;
+				}
+				.consent-text a {
+					font-weight: 700;
+					text-decoration: underline;
+				}
+				.consent-actions {
+					display: flex;
+					gap: 0.5rem;
+				}
+				.consent-btn {
+					min-height: 2.75rem;
+					padding: 0.5rem 1.1rem;
+					font-size: 0.875rem;
+					font-weight: 700;
+					cursor: pointer;
+				}
+				.consent-btn:focus-visible {
+					outline: 2px solid var(--color-ring);
+					outline-offset: 2px;
+				}
+				.consent-btn-solid {
+					background: var(--color-primary);
+					color: var(--color-primary-foreground);
+					border: 1px solid var(--color-primary);
+				}
+				.consent-btn-ghost {
+					background: transparent;
+					color: var(--color-foreground);
+					border: 1px solid var(--color-border);
+				}
+			</style>
+		</>
+	)
+}

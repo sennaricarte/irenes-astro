@@ -31,6 +31,10 @@ function externalHrefs(body) {
 
 const map = JSON.parse(readFileSync(mapPath, 'utf8'));
 const missing = [];
+const ALLOWED_REL = new Set(['', 'sponsored', 'nofollow', 'sponsored nofollow']);
+for (const [href, rel] of Object.entries(map)) {
+	if (!ALLOWED_REL.has(rel)) missing.push(`rel inválido "${rel}" para ${href}`);
+}
 
 for (const file of readdirSync(postsDir)) {
 	if (!file.endsWith('.md')) continue;
