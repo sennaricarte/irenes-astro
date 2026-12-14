@@ -1,57 +1,54 @@
 ---
 title: "Quanto cobra um montador de móveis: preços por móvel e como orçar"
-seoTitle: "Quanto Cobra um Montador de Móveis? Preços — Irenes"
-description: "Montar um guarda-roupa custa de R$ 150 a R$ 350; mesa, rack e cômoda ficam entre R$ 120 e R$ 230. Veja preços por móvel, por hora e como pedir orçamento."
+seoTitle: "Montador de Móveis: Tabela de Preços por Peça — Irenes"
+description: "Tabela de preços do montador de móveis consultada em 14/12/2026: guarda-roupa de R$ 150 a R$ 350, mesa e escrivaninha por R$ 65. Veja por peça e como orçar."
 pubDate: "2025-10-29T18:56:43+00:00"
-updatedDate: 2026-09-24
+updatedDate: 2026-12-14
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/quanto-cobra-um-montador-de-moveis/quanto-cobra-um-montador-de-moveis-02.jpg
 heroAlt: "Montador agachado usando parafusadeira para montar as gavetas de uma cômoda de madeira clara"
 originalUrl: "https://irenes.com.br/quanto-cobra-um-montador-de-moveis"
 ---
-O móvel chegou, as caixas ocuparam a sala e a montagem não veio inclusa. Antes de aceitar o primeiro orçamento, vale saber o que é um preço razoável: pelas tabelas das principais plataformas de contratação de serviços, a montagem de um guarda-roupa costuma ficar entre R$ 150 e R$ 350, e móveis menores, como mesa, rack e cômoda, entre R$ 120 e R$ 230. Quem cobra por hora pede, em média, de R$ 60 a R$ 100.
+**Resposta direta:** pelos custos médios estimados do GetNinjas, consultados em 14/12/2026, montar um guarda-roupa custa de **R$ 150 a R$ 350**, conforme o modelo, e móveis menores ficam bem abaixo disso:
 
-Esses números são referências, não tabela oficial. O valor final depende do tamanho do móvel, da quantidade de peças, do acesso ao local e da sua cidade. A seguir, você vê os preços por tipo de móvel, o que faz o orçamento subir e como pedir uma cotação que não traga surpresas no dia da montagem.
+| Móvel ou serviço | Custo médio estimado |
+| --- | --- |
+| Mesa ou escrivaninha | R$ 65 |
+| Montagem de beliche | R$ 75 |
+| Montador de móveis (serviço avulso) | R$ 80 |
+| Armários | R$ 100 |
+| Desmontagem de guarda-roupa | R$ 100 |
+| Guarda-roupa de solteiro (2 a 4 portas) | R$ 150 |
+| Guarda-roupa de casal (4 a 6 portas) | R$ 200 |
+| Guarda-roupa com portas de correr | R$ 250 |
+| Guarda-roupa embutido | R$ 350 |
+
+Fonte: [guia de preços de montagem de guarda-roupa do GetNinjas](https://www.getninjas.com.br/reformas-e-reparos/montador-de-moveis/preco/montagem-de-guarda-roupa), consultado em 14/12/2026. São custos médios estimados da plataforma, não tabela oficial: o valor final depende do tamanho do móvel, da quantidade de peças, do acesso ao local e da sua cidade. A seguir, você vê como cada forma de cobrança funciona, o que faz o orçamento subir e como pedir uma cotação sem surpresas no dia da montagem.
 
 ## Quanto cobra um montador de móveis hoje
 
 Existem três formas de cobrança, e cada uma faz mais sentido em uma situação:
 
-- **Por peça:** é a mais comum e a mais fácil de comparar. Você sabe de antemão quanto vai pagar por cada móvel.
-- **Por hora:** aparece quando o montador não consegue prever o tempo, como em móveis usados, sem manual ou com peças faltando. Segundo o [GetNinjas](https://www.getninjas.com.br/reformas-e-reparos/montador-de-moveis/preco/montador-de-moveis), a hora costuma sair entre R$ 60 e R$ 100.
-- **Por diária:** usada quando há muitos móveis no mesmo endereço, como na mudança para um apartamento novo. Vale pedir essa opção sempre que a lista passar de quatro ou cinco itens.
+- **Por peça:** é a mais comum e a mais fácil de comparar. Você sabe de antemão quanto vai pagar por cada móvel, como na tabela acima.
+- **Por hora:** aparece quando o montador não consegue prever o tempo, como em móveis usados, sem manual ou com peças faltando. Nesse formato, combine antes um teto de horas para o orçamento não ficar aberto.
+- **Por diária ou pacote fechado:** usada quando há muitos móveis no mesmo endereço, como na mudança para um apartamento novo. As plataformas não divulgam uma diária padrão de referência, então o caminho é pedir preço fechado pela lista completa de itens, em vez de aceitar uma diária sem escopo definido.
 
-Na média geral, o [Triider](https://www.triider.com.br/montagem-de-moveis/montador-de-moveis/preco/) informa um valor médio de R$ 198 por orçamento de montagem, com pedidos que vão de R$ 45 (uma peça simples) a mais de R$ 1.600 (conjuntos grandes, com vários móveis).
+Como segunda referência, os profissionais listados na página de [montador de móveis do Triider](https://www.triider.com.br/montagem-de-moveis/montador-de-moveis), consultada em 14/12/2026, exibem preços médios por serviço entre cerca de R$ 145 e R$ 200. É a média dos serviços de cada profissional na plataforma, não o preço de um móvel específico, mas confirma a ordem de grandeza da tabela do GetNinjas.
 
-## Preço da montagem por tipo de móvel
+## Quanto custa montar um guarda-roupa
 
-A tabela reúne as médias divulgadas pelo GetNinjas e pelo Triider. Considere os valores como ponto de partida: a tabela do Triider tem alguns anos, então os preços atuais tendem a estar acima dela.
+O guarda-roupa é o móvel que mais pesa no orçamento, porque concentra peças, dobradiças, gavetas e regulagem. Pelos custos médios estimados do GetNinjas (consulta em 14/12/2026):
 
-| Móvel | Preço médio de referência | Fonte |
-| --- | --- | --- |
-| Mesa ou escrivaninha | R$ 122 | Triider |
-| Instalação de painel ou suporte de TV | R$ 140 | Triider |
-| Guarda-roupa solteiro (2 a 4 portas) | R$ 150 | GetNinjas |
-| Armário de banheiro | R$ 170 | Triider |
-| Rack de TV | R$ 180 | Triider |
-| Guarda-roupa casal (4 a 6 portas) | R$ 200 | GetNinjas |
-| Cômoda ou gaveteiro | R$ 230 | Triider |
-| Guarda-roupa com portas de correr | R$ 250 | GetNinjas |
-| Desmontar e montar em outro endereço | R$ 260 | Triider |
-| Guarda-roupa embutido | R$ 350 | GetNinjas |
+- **Solteiro, de 2 a 4 portas:** R$ 150
+- **Casal, de 4 a 6 portas:** R$ 200
+- **Portas de correr:** R$ 250
+- **Embutido:** R$ 350
+- **Só desmontar:** R$ 100, em média
 
-O [guia de montagem de guarda-roupa do GetNinjas](https://www.getninjas.com.br/reformas-e-reparos/montador-de-moveis/preco/montagem-de-guarda-roupa) mostra bem por que o mesmo tipo de móvel tem preços tão diferentes: portas de correr, espelhos e gavetas internas aumentam o tempo de trabalho, e o preço acompanha.
+O [guia de montagem de guarda-roupa do GetNinjas](https://www.getninjas.com.br/reformas-e-reparos/montador-de-moveis/preco/montagem-de-guarda-roupa) mostra bem por que o mesmo tipo de móvel tem preços tão diferentes: portas de correr, espelhos e gavetas internas aumentam o tempo de trabalho, e o preço acompanha. Se a ideia é desmontar em um endereço e montar em outro, peça os dois serviços no mesmo orçamento e confirme se o transporte entre os endereços está incluído ou é cobrado à parte.
 
-### Exemplos de serviços reais
-
-Para dar uma ideia mais concreta, estes são serviços realizados e publicados pelo Triider, com o valor efetivamente pago:
-
-- **São Paulo:** montagem de conjunto de sala de jantar (mesa de 120 × 80 cm com 4 cadeiras) por R$ 120.
-- **Porto Alegre:** três móveis no mesmo endereço (cama de solteiro com cama auxiliar, cômoda de quatro gavetas e escrivaninha) por R$ 195.
-- **Curitiba:** desmontagem de uma cama queen e montagem em outro endereço, a menos de 1 km, por R$ 200.
-
-Repare no exemplo de Porto Alegre: três móveis saíram por menos do que a média de um guarda-roupa com portas de correr. Juntar vários itens no mesmo atendimento é a forma mais simples de reduzir o custo por peça.
+Juntar vários móveis no mesmo atendimento costuma reduzir o custo por peça, porque o deslocamento do profissional é um só. Vale listar todos os itens, inclusive os pequenos, já no primeiro pedido de orçamento.
 
 ## Quanto tempo leva a montagem
 
@@ -126,7 +123,15 @@ Já em guarda-roupas grandes, móveis com portas de correr ou qualquer item que 
 
 ### Quanto custa montar um guarda-roupa?
 
-Pelas médias do GetNinjas, de R$ 150 (solteiro, de 2 a 4 portas) a R$ 350 (embutido). Modelos de casal ficam por volta de R$ 200, e os de portas de correr, perto de R$ 250.
+Pelos custos médios estimados do GetNinjas, consultados em 14/12/2026, de R$ 150 (solteiro, de 2 a 4 portas) a R$ 350 (embutido). Modelos de casal ficam por volta de R$ 200, e os de portas de correr, perto de R$ 250.
+
+### Existe uma tabela de preço de montador de móveis?
+
+Não existe tabela oficial. O que há são custos médios estimados das plataformas de contratação: na consulta de 14/12/2026, o GetNinjas estimava R$ 65 para mesa ou escrivaninha, R$ 100 para armários e de R$ 150 a R$ 350 para guarda-roupas, conforme o modelo. Use esses valores como referência para comparar orçamentos, não como preço garantido.
+
+### Quanto cobra um montador de móveis por dia?
+
+As plataformas não divulgam uma diária padrão. Para vários móveis no mesmo endereço, o mais seguro é pedir preço fechado pela lista completa de itens. Se o profissional insistir em diária, combine antes o que está incluído, o horário de início e fim e o que acontece se o serviço passar do dia.
 
 ### É melhor pagar por hora ou por peça?
 
@@ -138,14 +143,15 @@ Normalmente, sim. Parafusos e ferragens, porém, devem vir com o móvel. Se falt
 
 ### Desmontar e montar custa o dobro?
 
-Não necessariamente. O Triider aponta uma média de R$ 260 para desmontar e montar em outro endereço, e um dos serviços publicados na plataforma, com uma cama queen, saiu por R$ 200. O transporte entre os endereços costuma ser cobrado à parte.
+Não necessariamente. Só a desmontagem de um guarda-roupa tem custo médio estimado de R$ 100 no GetNinjas (consulta em 14/12/2026), e juntar desmontagem e montagem no mesmo profissional costuma sair mais barato do que contratar os dois serviços separados. O transporte entre os endereços geralmente é cobrado à parte: confirme antes.
 
 ## Resumo
 
-Um montador de móveis cobra, em média, de R$ 120 a R$ 230 por móveis simples e de R$ 150 a R$ 350 por guarda-roupas, ou de R$ 60 a R$ 100 por hora. Para pagar um preço justo, descreva bem o que precisa ser montado, junte vários móveis no mesmo atendimento, confira as peças antes da visita e compare pelo menos três orçamentos com o mesmo escopo.
+Pelos custos médios estimados do GetNinjas consultados em 14/12/2026, um montador de móveis cobra cerca de R$ 65 por mesa ou escrivaninha, R$ 100 por armários e de R$ 150 a R$ 350 por guarda-roupas, conforme o modelo. Para pagar um preço justo, descreva bem o que precisa ser montado, junte vários móveis no mesmo atendimento, confira as peças antes da visita e compare pelo menos três orçamentos com o mesmo escopo.
 
 **Leia também:**
 
 - [como escolher profissionais de confiança](/contratacao-sem-stress-guia-profissionais-confianca/)
+- [como planejar uma reforma em casa](/como-planejar-reforma-em-casa/)
 - [quando chamar uma desentupidora especializada](/desentupidora-especializada-quando-chamar/)
 - [o que fazer nas primeiras horas de uma emergência hidráulica](/emergencia-hidraulica-em-casa-guia-primeiras-horas/)
