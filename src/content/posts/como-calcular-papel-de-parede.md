@@ -1,9 +1,9 @@
 ---
 title: "Como calcular papel de parede: calculadora de rolos"
 seoTitle: "Como calcular papel de parede: calculadora de rolos"
-description: "Calcule quantos rolos de papel de parede comprar: calculadora, método por tiras e exemplos com estampa, porta, janela, meia parede e quarto infantil."
+description: "Quantos metros um rolo de papel de parede cobre e quantos rolos comprar: calculadora, método por tiras e exemplos com estampa, porta e janela."
 pubDate: "2025-10-29T14:04:54+00:00"
-updatedDate: 2026-11-11
+updatedDate: 2026-12-14
 category: "decoracao"
 tags: []
 heroImage: ../../assets/posts/como-calcular-papel-de-parede/como-calcular-papel-de-parede-02.jpg
@@ -15,6 +15,14 @@ calculadora: papel-de-parede
 
 Parece complicado, mas são cinco contas simples. Se preferir o resultado direto, use a calculadora logo abaixo do sumário. Depois dela, você vê o método passo a passo, exemplos completos e os ajustes para papel com estampa, portas, janelas, meia parede e quarto infantil.
 
+### Como usar a calculadora desta página
+
+1. Informe a **largura total das paredes** que vão receber papel, já somando todas e descontando só a largura das portas.
+2. Informe a **altura da parede** no ponto mais alto.
+3. Confira a **largura e o comprimento do rolo** na embalagem e ajuste os campos se o seu papel fugir do padrão 0,53 × 10 m.
+4. Se o papel tiver estampa, informe o **rapport** da embalagem; sem estampa, deixe zero.
+5. O resultado já sai arredondado para cima, em número de rolos. Some um rolo de reserva do mesmo lote se for sua primeira aplicação.
+
 ## Quantos metros quadrados um rolo cobre
 
 A área de um rolo é a largura multiplicada pelo comprimento. Segundo o [guia da Leroy Merlin](https://blog.leroymerlin.com.br/como-calcular-papel-de-parede/), o tamanho varia um pouco entre fabricantes, mas o mais comum é 53 cm por 10 m. Com essa medida:
@@ -25,6 +33,15 @@ A área de um rolo é a largura multiplicada pelo comprimento. Segundo o [guia d
 - **1 metro de papel com 0,53 m de largura** = 0,53 m²
 
 Esse é o rendimento teórico. Alguns fabricantes já trabalham com um número menor, que considera as perdas de corte: a [Sr. Celulose](https://srcelulose.com.br/calculoderolos), por exemplo, usa 4,5 m² como área de cobertura de um rolo de 53 cm × 10 m.
+
+Os tamanhos mais encontrados, sempre com 0,53 m de largura, rendem assim em teoria:
+
+| Rolo | Área teórica | Tiras numa parede de 2,60 m |
+| --- | --- | --- |
+| 0,53 × 5 m | 2,65 m² | 1 tira de 2,70 m (sobram 2,30 m) |
+| 0,53 × 10 m | 5,3 m² | 3 tiras de 2,70 m (sobra 1,90 m) |
+
+Repare no rolo de 5 m: ele rende uma única tira de parede inteira, e a sobra só serve para trechos curtos. É por isso que rolo curto costuma sair mais caro por metro útil, mesmo com preço de prateleira menor.
 
 Antes de fazer qualquer conta, confira a embalagem do papel que você escolheu. Existem rolos mais largos e mais curtos, e os papéis adesivos costumam ter medidas próprias. Se o seu caso é adesivo, veja também [como aplicar papel de parede adesivo](/como-aplicar-papel-de-parede-adesivo/).
 
@@ -127,6 +144,7 @@ Depois da conta, dois cuidados evitam dor de cabeça:
 
 - **Compre todos os rolos do mesmo lote.** Rolos da mesma referência, mas de lotes diferentes, podem ter pequenas variações de cor. O número do lote vem na etiqueta.
 - **Reserve um rolo extra** se for sua primeira aplicação ou se o papel tiver estampa. Ele cobre erros de corte e serve para reparos futuros, já com a cor idêntica.
+- **Conte a margem de perda no corte, não no chute:** os 10 cm somados à altura de cada tira e o arredondamento das tiras para cima já são a margem do método. Quem calcula pela área e ainda adiciona "10% de perda" continua subestimando, porque a perda real está nas sobras de cada rolo, como mostra o exemplo do quarto.
 
 Para conferir as contas, use a calculadora deste artigo ou uma [calculadora online](https://www.calculadoraonline.com.br/basica) comum: são só divisões e multiplicações.
 
@@ -148,7 +166,7 @@ Antes de comprar, confira:
 3. Calculei por tiras, com a calculadora ou à mão.
 4. Considerei um rolo de reserva do mesmo lote.
 
-Para a etapa seguinte, veja [como tirar papel de parede](/como-tirar-papel-de-parede/) antigo antes de aplicar o novo.
+Para a etapa seguinte, veja [como tirar papel de parede](/como-tirar-papel-de-parede/) antigo antes de aplicar o novo e, se o papel escolhido for adesivo, [como aplicar papel de parede adesivo](/como-aplicar-papel-de-parede-adesivo/) sem bolhas.
 
 ## Perguntas frequentes
 
@@ -167,6 +185,14 @@ Com pé-direito de 2,60 m, uma porta e papel liso, cerca de 9 rolos pelo método
 ### Um rolo de papel de parede tem quantos metros?
 
 O mais comum tem 10 m de comprimento por 0,53 m de largura. Confira sempre a embalagem, porque o tamanho varia entre fabricantes.
+
+### Quantos metros de papel de parede eu preciso?
+
+Depende da altura da parede, porque o papel é cortado em tiras verticais. Some a largura de todas as paredes, divida pela largura do rolo (0,53 m no padrão) para saber o número de tiras, e veja quantas tiras cada rolo rende. A calculadora desta página faz essa conta com as suas medidas.
+
+### Um rolo de 5 metros cobre quantos metros quadrados?
+
+Com 0,53 m de largura, são 2,65 m² em teoria. Numa parede de 2,60 m de altura, ele rende uma única tira inteira de 2,70 m, e a sobra de 2,30 m só serve para trechos curtos, como acima de uma porta.
 
 ### Uma parede de 5 m por 4 m tem quantos metros quadrados?
 

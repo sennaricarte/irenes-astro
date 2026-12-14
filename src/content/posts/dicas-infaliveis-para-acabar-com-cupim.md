@@ -1,13 +1,13 @@
 ---
 title: "Como acabar com cupim em casa: o que funciona e o que é mito"
 seoTitle: "Como acabar com cupim em casa: o que funciona — Irenes"
-description: "Descubra se o cupim é de madeira seca ou subterrâneo, como tratar móveis, quando chamar uma dedetizadora e por que água quente e vinagre não resolvem."
+description: "Bicarbonato, água quente e cloro matam cupim? Veja o que funciona, os sinais de infestação e quando só a descupinização profissional resolve."
 pubDate: "2025-10-25T13:07:31+00:00"
-updatedDate: 2026-09-24
+updatedDate: 2026-12-14
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/dicas-infaliveis-para-acabar-com-cupim/acabar-com-cupim-02.jpg
-heroAlt: "Como Acabar com Cupim em Casa: Água Quente Funciona? 8 Dicas Infalíveis"
+heroAlt: "Madeira atacada por cupim, com furos e grânulos na superfície"
 originalUrl: "https://irenes.com.br/dicas-infaliveis-para-acabar-com-cupim"
 ---
 Um montinho de pó embaixo do móvel, furinhos na madeira ou asas espalhadas perto da janela: esses são os sinais que costumam revelar o cupim. A primeira reação é procurar uma receita caseira, mas o que realmente decide o tratamento é outra coisa: **qual cupim está na sua casa**.
@@ -47,7 +47,7 @@ Quando o cupim é de madeira seca e está em um móvel, dá para tratar a peça 
 
 1. **Isole o móvel.** Não leve a peça atacada para outro cômodo ou outra casa: é assim que o cupim de madeira seca se espalha.
 2. **Localize os furos.** Limpe todo o pó e observe onde aparecem grânulos novos nos dias seguintes. São esses os pontos ativos.
-3. **Use um cupinicida para madeira registrado na Anvisa**, aplicado nos furos com o bico injetor ou a seringa indicados na embalagem. Siga a diluição, o tempo de ventilação e os equipamentos de proteção descritos no rótulo.
+3. **Use um cupinicida para madeira registrado na Anvisa**, aplicado nos furos com o bico injetor ou a seringa indicados na embalagem. Siga a diluição, o tempo de ventilação e os equipamentos de proteção descritos no rótulo. Tire crianças e animais do cômodo durante a aplicação e só volte a usar o móvel depois do tempo de ventilação indicado; guarde o produto fora do alcance deles e nunca reaproveite a embalagem.
 4. **Avalie o estado da peça.** Se a madeira já está oca e quebradiça, o tratamento não recupera a resistência. Nesse caso, vale mais descartar a peça (sem doar nem reaproveitar) do que manter um foco em casa.
 5. **Para móveis de valor ou muitas peças atacadas**, empresas especializadas fazem o tratamento em câmara, conhecido como expurgo, que alcança o interior da madeira.
 
@@ -67,7 +67,9 @@ O controle eficaz trabalha a colônia, com barreira química no solo ou sistemas
 
 **Cravo-da-índia e alho** aparecem em muitas listas de receitas caseiras, mas não há evidência de que eliminem uma infestação. No máximo, disfarçam o problema enquanto a colônia continua ativa.
 
-**Bicarbonato com açúcar** é uma receita pensada para outros insetos. O cupim se alimenta de celulose, presente na madeira, no papel e no papelão, e não é atraído por açúcar.
+**Bicarbonato de sódio**, com ou sem açúcar, não tem ação comprovada contra cupim. A receita é pensada para outros insetos: o cupim se alimenta de celulose, presente na madeira, no papel e no papelão, e não é atraído por açúcar. No máximo, o pó atinge os insetos da superfície, sem chegar à colônia dentro da madeira ou do solo. Umidade extra no local, aliás, favorece o cupim subterrâneo.
+
+**Cloro e água sanitária** também não eliminam cupim: agem só onde o líquido encosta, mancham e danificam a madeira e ainda criam risco se misturados com outros produtos de limpeza. Não é tratamento, é só agressão à peça atacada.
 
 O risco das receitas caseiras não é só não funcionar. É dar a impressão de que o problema foi resolvido enquanto o cupim continua avançando, principalmente no caso do subterrâneo.
 
@@ -104,6 +106,18 @@ Mata só os cupins que a água atinge diretamente. Como a colônia fica dentro d
 ### Vinagre mata cupim?
 
 O vinagre age só na superfície, onde a maioria dos cupins não está. Não elimina a colônia.
+
+### Bicarbonato mata cupim?
+
+Não há evidência de que bicarbonato elimine cupim. Ele não alcança a colônia dentro da madeira ou do solo, e a receita com açúcar é pensada para outros insetos: cupim se alimenta de celulose, não de açúcar.
+
+### Cloro ou água sanitária mata cupim?
+
+Não elimina a infestação. O cloro age só por contato na superfície, danifica a madeira e não chega à colônia. Também nunca deve ser misturado com vinagre ou outros produtos de limpeza, pelo risco de gases tóxicos.
+
+### Quais são os sinais de cupim em casa?
+
+Grânulos secos parecidos com areia caindo de furinhos no móvel indicam cupim de madeira seca. Túneis de terra em paredes e rodapés indicam cupim subterrâneo. Asas caídas perto de janelas e lâmpadas, depois de uma revoada, indicam colônia madura por perto.
 
 ### O que fazer com cupim no guarda-roupa?
 
