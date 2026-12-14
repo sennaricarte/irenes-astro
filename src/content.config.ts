@@ -6,6 +6,7 @@ const taxonomySchema = () =>
 	z.object({
 		slug: z.string(),
 		name: z.string(),
+		seoTitle: z.string().optional(),
 		description: z.string().optional(),
 		familia: z.string().optional(),
 		noindex: z.boolean().default(false),

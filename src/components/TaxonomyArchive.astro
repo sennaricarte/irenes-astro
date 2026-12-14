@@ -7,15 +7,16 @@ import ListingSidebar from './ListingSidebar.astro';
 interface Props {
 	kind: 'categoria' | 'tag';
 	name: string;
+	title?: string;
 	description?: string;
 	canonical: string;
 	noindex?: boolean;
 	posts: CollectionEntry<'posts'>[];
 	categoryNames: Record<string, string>;
-	familia?: { slug: string; name: string };
+	familia?: { slug: string; name: string; noindex?: boolean };
 }
 
-const { kind, name, description, canonical, noindex = false, posts, categoryNames, familia } = Astro.props;
+const { kind, name, title, description, canonical, noindex = false, posts, categoryNames, familia } = Astro.props;
 const eyebrow = kind === 'categoria' ? 'Categoria' : 'Tag';
 const noun = posts.length === 1 ? 'artigo' : 'artigos';
 const verb = kind === 'categoria' ? (posts.length === 1 ? 'publicado' : 'publicados') : posts.length === 1 ? 'encontrado' : 'encontrados';
@@ -26,7 +27,12 @@ const grid = kind === 'categoria';
 const crumbs: { name: string; item?: string }[] = [{ name: 'Início', item: home }];
 if (kind === 'tag') crumbs.push({ name: 'Tags' });
 if (kind === 'categoria' && familia) {
-	crumbs.push({ name: familia.name, item: new URL(`/categoria/${familia.slug}/`, Astro.site).href });
+	// Categoria-pai noindex entra como texto, sem link (breadcrumb visível = schema).
+	crumbs.push(
+		familia.noindex
+			? { name: familia.name }
+			: { name: familia.name, item: new URL(`/categoria/${familia.slug}/`, Astro.site).href },
+	);
 }
 crumbs.push({ name, item: canonical });
 
@@ -37,17 +43,28 @@ const json = JSON.stringify({
 	'@graph': [
 		{
 			'@type': 'CollectionPage',
-			name,
+			'@id': canonical,
+			name: title ?? name,
 			...(description ? { description } : {}),
 			url: canonical,
-			isPartOf: { '@type': 'WebSite', name: 'Irenes', url: home },
+			isPartOf: { '@id': 'https://irenes.com.br/#website' },
+			mainEntity: {
+				'@type': 'ItemList',
+				numberOfItems: posts.length,
+				itemListElement: posts.map((post, index) => ({
+					'@type': 'ListItem',
+					position: index + 1,
+					url: new URL(`/${post.id}/`, Astro.site).href,
+					name: post.data.title,
+				})),
+			},
 		},
 		{ '@type': 'BreadcrumbList', itemListElement: breadcrumb },
 	],
 }).replace(/</g, '\\u003c');
 ---
 
-<BaseLayout title={`${name} — Irenes`} description={description || name} canonical={canonical} noindex={noindex}>
+<BaseLayout title={title ?? `${name} — Irenes`} description={description || name} canonical={canonical} noindex={noindex}>
 	<script slot="jsonld" type="application/ld+json" set:html={json} />
 	<div class="mx-auto w-full max-w-[var(--container-page)] px-4 py-8 md:px-8">
 		<nav class="mb-6" aria-label="Breadcrumb">

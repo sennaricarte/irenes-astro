@@ -42,9 +42,15 @@ function blockedPaths() {
 	return blocked;
 }
 
-function postLastmods() {
+// Lastmod derivado do conteúdo real: posts pela própria data; hubs pela
+// data mais recente dos posts indexáveis da categoria; home e /categorias/
+// pela mais recente geral; institucionais pela última alteração conhecida
+// (PR1, 2026-12-14). Nada de data inventada por página.
+function derivedLastmods() {
 	const lastmods = new Map();
 	const postsDir = path.join(root, 'src/content/posts');
+	let latestOverall = null;
+	const latestByCategory = new Map();
 	for (const file of fs.readdirSync(postsDir)) {
 		if (!file.endsWith('.md')) continue;
 		const { data } = matter(fs.readFileSync(path.join(postsDir, file), 'utf8'));
@@ -53,12 +59,29 @@ function postLastmods() {
 		const date = source instanceof Date ? source : new Date(source);
 		if (Number.isNaN(date.getTime())) continue;
 		lastmods.set(`/${file.slice(0, -3)}/`, date.toISOString());
+		if (data.noindex) continue;
+		if (!latestOverall || date > latestOverall) latestOverall = date;
+		const category = typeof data.category === 'string' ? data.category : '';
+		if (category && (!latestByCategory.has(category) || date > latestByCategory.get(category))) {
+			latestByCategory.set(category, date);
+		}
+	}
+	for (const [category, date] of latestByCategory) {
+		lastmods.set(`/categoria/${category}/`, date.toISOString());
+	}
+	if (latestOverall) {
+		lastmods.set('/', latestOverall.toISOString());
+		lastmods.set('/categorias/', latestOverall.toISOString());
+	}
+	const institutional = '2026-12-14T00:00:00.000Z';
+	for (const slug of ['sobre', 'contato', 'politica-de-privacidade', 'termos-de-servico']) {
+		lastmods.set(`/${slug}/`, institutional);
 	}
 	return lastmods;
 }
 
 const blocked = blockedPaths();
-const postLastmod = postLastmods();
+const derivedLastmod = derivedLastmods();
 
 // https://astro.build/config
 export default defineConfig({
@@ -81,7 +104,7 @@ export default defineConfig({
 			serialize(item) {
 				const pathname = new URL(item.url).pathname;
 				const withSlash = pathname.endsWith('/') ? pathname : `${pathname}/`;
-				const lastmod = postLastmod.get(withSlash);
+				const lastmod = derivedLastmod.get(withSlash) ?? derivedLastmod.get(pathname);
 				if (!lastmod) {
 					const copy = { ...item };
 					delete copy.lastmod;

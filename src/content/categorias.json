@@ -9,6 +9,7 @@
 	{
 		"slug": "beleza",
 		"name": "Beleza",
+		"seoTitle": "Beleza e Autocuidado: Skincare e Cabelos — Irenes",
 		"description": "Guias de beleza para o dia a dia: rotinas de skincare, limpeza de pele e cuidados com os cabelos, como cronograma e hidratação capilar.",
 		"noindex": false,
 		"originalUrl": "https://irenes.com.br/?categoria=beleza"
@@ -31,6 +32,7 @@
 	{
 		"slug": "casa",
 		"name": "Casa",
+		"seoTitle": "Casa: Desentupimento, Manutenção e Limpeza — Irenes",
 		"description": "Guias para cuidar da casa: desentupimento, vazamentos, pragas, manutenção, limpeza e como contratar bons profissionais, passo a passo.",
 		"noindex": false,
 		"originalUrl": "https://irenes.com.br/?categoria=casa"
@@ -52,6 +54,7 @@
 	{
 		"slug": "decoracao",
 		"name": "Decoração",
+		"seoTitle": "Decoração: Papel de Parede e Interiores — Irenes",
 		"description": "Ideias e guias de decoração: papel de parede (como calcular, aplicar e tirar), decoração de interiores e escolhas de estilo para a casa.",
 		"noindex": false,
 		"originalUrl": "https://irenes.com.br/?categoria=decoracao"
@@ -81,6 +84,7 @@
 	{
 		"slug": "estilos-de-decoracao",
 		"name": "Estilos de Decoração",
+		"seoTitle": "Estilos de Decoração: Sofá e Poltrona — Irenes",
 		"description": "Peças que definem o estilo da casa: o sofá Chesterfield e a poltrona costela com puff em couro, com seu design e sua história.",
 		"familia": "decoracao",
 		"noindex": false,
@@ -118,6 +122,7 @@
 	{
 		"slug": "organizacao-pratica",
 		"name": "Organização Prática",
+		"seoTitle": "Organização Prática da Casa e Limpeza — Irenes",
 		"description": "Organização do dia a dia da casa: rotina de limpeza, mudança, como prevenir entupimentos e como encontrar profissionais de manutenção.",
 		"familia": "casa",
 		"noindex": false,
@@ -141,6 +146,7 @@
 	{
 		"slug": "rotinas-e-limpeza",
 		"name": "Rotinas e Limpeza",
+		"seoTitle": "Pragas e Entupimentos: Rotinas de Limpeza — Irenes",
 		"description": "Rotinas e problemas do dia a dia da casa: como eliminar pernilongos e resolver um vaso sanitário entupido com métodos caseiros.",
 		"familia": "casa",
 		"noindex": false,
@@ -156,6 +162,7 @@
 	{
 		"slug": "skincare",
 		"name": "Skincare",
+		"seoTitle": "Skincare: Rotina e Limpeza de Pele — Irenes",
 		"description": "Skincare na prática: o que é, como montar a rotina, como fazer limpeza de pele em casa e quanto custa a limpeza profissional.",
 		"familia": "beleza",
 		"noindex": false,

@@ -6,12 +6,14 @@ import { sortPosts } from '../../lib/sort-posts';
 export async function getStaticPaths() {
 	const [categories, posts] = await Promise.all([getCollection('categorias'), getCollection('posts')]);
 	const names = Object.fromEntries(categories.map((item) => [item.id, item.data.name]));
+	const noindexBySlug = Object.fromEntries(categories.map((item) => [item.id, item.data.noindex]));
 	return categories.map((entry) => ({
 		params: { slug: entry.id },
 		props: {
 			entry,
 			posts: sortPosts(posts.filter((post) => post.data.category === entry.id)),
 			categoryNames: names,
+			categoryNoindex: noindexBySlug,
 		},
 	}));
 }
@@ -20,19 +22,25 @@ interface Props {
 	entry: CollectionEntry<'categorias'>;
 	posts: CollectionEntry<'posts'>[];
 	categoryNames: Record<string, string>;
+	categoryNoindex: Record<string, boolean>;
 }
 
-const { entry, posts, categoryNames } = Astro.props;
+const { entry, posts, categoryNames, categoryNoindex } = Astro.props;
 const canonical = new URL(`/categoria/${entry.id}/`, Astro.site).href;
 const familySlug = entry.data.familia;
 const familia = familySlug
-	? { slug: familySlug, name: categoryNames[familySlug] ?? familySlug }
+	? {
+			slug: familySlug,
+			name: categoryNames[familySlug] ?? familySlug,
+			noindex: categoryNoindex[familySlug] ?? false,
+		}
 	: undefined;
 ---
 
 <TaxonomyArchive
 	kind="categoria"
 	name={entry.data.name}
+	title={entry.data.seoTitle}
 	description={entry.data.description}
 	canonical={canonical}
 	noindex={entry.data.noindex}
