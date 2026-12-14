@@ -1,5 +1,8 @@
 /**
  * Aplica rel de src/data/outbound-rel.json nos links externos do corpo.
+ * Valores aceitos no mapa: "" (editorial), "sponsored", "nofollow" e
+ * "sponsored nofollow". Também expõe data-rel-type
+ * (sponsored | nofollow | editorial) para o evento click_outbound.
  * Links internos não são alterados.
  * target="_blank" em link externo ganha noopener.
  */
@@ -42,13 +45,19 @@ function walk(node, map) {
 			const tokens = new Set(relTokens(node.properties.rel));
 			if (Object.prototype.hasOwnProperty.call(map, href)) {
 				const mapped = map[href];
-				if (mapped !== '' && mapped !== 'sponsored' && mapped !== 'nofollow') {
+				const allowed = ['', 'sponsored', 'nofollow', 'sponsored nofollow'];
+				if (!allowed.includes(mapped)) {
 					throw new Error(`rel inválido em outbound-rel.json para ${href}`);
 				}
 				tokens.delete('sponsored');
 				tokens.delete('nofollow');
-				if (mapped) tokens.add(mapped);
+				for (const token of relTokens(mapped)) tokens.add(token);
 			}
+			node.properties.dataRelType = tokens.has('sponsored')
+				? 'sponsored'
+				: tokens.has('nofollow')
+					? 'nofollow'
+					: 'editorial';
 			const target = node.properties.target;
 			const blank = target === '_blank' || (Array.isArray(target) && target.includes('_blank'));
 			if (blank) tokens.add('noopener');

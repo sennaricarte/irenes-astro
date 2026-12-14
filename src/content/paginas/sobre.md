@@ -1,66 +1,34 @@
 ---
-title: "Sobre Nós: A Essência Irenes"
-description: "Conheça a essência do Irenes: onde a beleza encontra a paz do lar. Nossa missão é ser o seu guia prático de beleza, casa e decoração."
+title: "Sobre o Irenes"
+description: "O Irenes é um portal editorial de beleza, casa e decoração. Conheça os temas, a transparência sobre links comerciais e como falar com a gente."
 ---
 
-A Essência Irenes
+O **Irenes** (irenes.com.br) é um portal editorial sobre **beleza, casa e decoração**. Publicamos guias práticos e textos de inspiração para cuidar de si e do ambiente em que se vive — sem loja, sem venda de serviços e sem atendimento presencial.
 
-Onde a beleza encontra a paz do lar.
+O nome "Irene" remete a "paz": a proposta do portal é reunir, num só lugar, conteúdo útil e direto sobre os temas abaixo.
 
-Nossa história
+## O que publicamos
 
-## Onde a Beleza Encontra a Paz do Lar
+### Beleza e autocuidado
 
-Olá! Seja muito bem-vinda ao **Irenes.com.br**!
+Rotinas de skincare, cuidados com os cabelos e bem-estar, sempre em caráter informativo. Conteúdo de saúde não substitui a orientação de profissionais — veja os [Termos de Serviço](/termos-de-servico/).
 
-Nós nascemos da ideia de que o verdadeiro bem-estar começa de dentro para fora e se reflete no ambiente em que vivemos. Afinal, cuidar de si e cuidar do seu lar são atos de amor que andam de mãos dadas.
+### Casa e organização
 
-O nome "Irene" significa **"Paz"** e **"Pacificadora"**. É essa essência que queremos trazer para a sua vida: um refúgio de inspiração, onde você encontra dicas e ideias para cultivar a beleza, a harmonia e a tranquilidade em sua rotina.
+Limpeza, manutenção, organização e soluções para problemas comuns do lar, como entupimentos, pragas e reparos.
 
-🌸
+### Decoração
 
-"Cultive a Paz. Realce a Beleza. Transforme o Seu Lar."
+Ideias de decoração, papel de parede, móveis e ambientes, com atenção a custo e praticidade.
 
-— Irene Marques
+## Transparência sobre links comerciais
 
-Nosso conteúdo
+Parte dos artigos contém **links patrocinados ou de afiliado**: quando você clica nesses links e compra ou contrata algo no site de destino, o Irenes pode receber uma comissão, sem custo extra para você. Esses artigos exibem um aviso de transparência no topo do texto, e os links são marcados tecnicamente como `sponsored`.
 
-## Três Pilares Essenciais
+Links sem esse aviso são indicações editoriais. Em nenhum caso a existência de um link comercial muda o que recomendamos: se um produto ou serviço não fizer sentido para o tema do artigo, ele não entra. Os detalhes estão nos [Termos de Serviço](/termos-de-servico/).
 
-Acreditamos que toda mulher é uma guardiã da beleza e da paz. Nosso objetivo é ser o seu guia prático e inspirador nos três pilares essenciais da vida moderna.
+Preços, prazos e condições citados nos artigos podem mudar sem aviso — confira sempre as informações atuais no site de destino antes de comprar ou contratar.
 
-### Beleza & Autocuidado
+## Contato
 
-Compartilhamos rotinas de skincare, maquiagem e dicas de bem-estar que te fazem sentir confiante e radiante.
-
-### Casa & Organização
-
-Oferecemos métodos práticos e inteligentes para simplificar a organização e tornar sua casa um lugar funcional e livre de estresse.
-
-### Decoração & Harmonia
-
-Trazemos inspirações de decoração acessível que transformam seu espaço em um verdadeiro santuário de paz e personalidade.
-
-Identidade
-
-## Por Que o Plural "Irenes"?
-
-O plural **Irenes** celebra a diversidade de nós, mulheres, e a pluralidade de inspirações que buscamos diariamente. É o encontro de todas as *"Irenes"* dentro de você — a que cuida da pele, a que decora com carinho, a que busca a paz.
-
-### Paz
-
-O nome "Irene" significa Paz e Pacificadora. É essa essência que queremos trazer para a sua vida: um refúgio de inspiração e tranquilidade.
-
-### Pluralidade
-
-O plural Irenes celebra a diversidade de nós, mulheres, e a pluralidade de inspirações que buscamos diariamente.
-
-### Autocuidado
-
-Acreditamos que toda mulher é uma guardiã da beleza e da paz, seja na sua pele, na sua mente ou na sua casa.
-
-## Quer Conversar Conosco?
-
-Tem sugestões, dúvidas ou quer contribuir com nossa comunidade? Adoraríamos ouvir você!
-
-[Fale Conosco](/contato/)
+Sugestões de pauta, correções e dúvidas sobre o conteúdo chegam pelo e-mail **[contato@irenes.com.br](mailto:contato@irenes.com.br)**. É também o canal para exercer direitos previstos na LGPD, conforme a [Política de Privacidade](/politica-de-privacidade/).

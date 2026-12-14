@@ -88,7 +88,7 @@ Com a cola retirada e a limpeza concluída, a base ficará pronta para secar e r
 
 ## 5\. Acabamento e reparos: Lixar, corrigir base e preparar para pintura ou revestimento
 
-Finalize corrigindo a base: lixe as imperfeições, aplique [massa corrida](https://www.madeiramadeira.com.br/central-de-dicas/artigos/como-passar-massa-corrida-na-parede?utm_source=google&utm_medium=cpc&utm_content=&utm_term=&utm_id=1739546055&gad_source=1&gad_campaignid=1739546055&gbraid=0AAAAADr4g_GS_eetsSgcAG0ppdlpA7yAf&gclid=Cj0KCQjw9obIBhCAARIsAGHm1mSWWJHGjZXBlwQCVc2gsvmW2A1cj8n_QACmoQmHNXcLlJ_4dZOOvesaAjcQEALw_wcB) onde for preciso e deixe tudo secar antes de pintar ou instalar o novo revestimento, são passos que garantem um acabamento com cara de profissional.
+Finalize corrigindo a base: lixe as imperfeições, aplique [massa corrida](https://www.madeiramadeira.com.br/central-de-dicas/artigos/como-passar-massa-corrida-na-parede) onde for preciso e deixe tudo secar antes de pintar ou instalar o novo revestimento, são passos que garantem um acabamento com cara de profissional.
 
 Primeiro, lixa-se com movimentos suaves para nivelar restos de cola e pequenos relevos; em seguida limpa-se o pó e aplica-se massa nas falhas, seguindo a instrução do fabricante. Deixe o produto secar o tempo indicado antes de lixar novamente, isso assegura uma superfície uniforme e evita surpresas depois da pintura.
 

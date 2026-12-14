@@ -1,71 +1,64 @@
 ---
 title: "Política de Privacidade"
-description: "Entenda como o Irenes cuida das suas informações e respeita a sua privacidade."
+description: "Como o Irenes trata dados pessoais: contato por e-mail, busca local, cookies de medição só com consentimento e direitos da LGPD."
 ---
 
-Legal
+Última atualização: 14 de dezembro de 2026
 
-Última atualização: 20 de fevereiro de 2026
+Esta página explica, de forma direta, quais dados pessoais o **irenes.com.br** trata, para quê, e quais são os seus direitos pela Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).
 
-No Irenes, acreditamos que cuidar bem começa pelo respeito. Isso inclui respeitar a sua privacidade. Esta página explica, de forma clara e transparente, quais informações coletamos quando você visita o **irenes.com.br**, como as utilizamos e quais são os seus direitos.
+## 1. O que o site não tem
 
-## 1\. Quais informações coletamos
+Para evitar dúvidas: o Irenes **não tem formulário de contato, newsletter, cadastro de usuários nem área logada**. Ninguém precisa se cadastrar para ler os artigos, e não enviamos e-mails de marketing.
 
-Coletamos apenas o necessário para oferecer uma boa experiência no site:
+## 2. Dados que tratamos
 
--   **Dados de navegação:** como o endereço IP, o tipo de dispositivo e navegador, as páginas que você visitou e o tempo de permanência. Essas informações nos ajudam a entender como o conteúdo é consumido e a melhorá-lo continuamente.
--   **Dados que você nos envia:** nome e e-mail fornecidos voluntariamente ao preencher o formulário de contato ou se inscrever em comunicações do Irenes.
--   **Cookies:** pequenos arquivos que permitem lembrar preferências de navegação e mensurar o alcance do nosso conteúdo. Você pode desativá-los nas configurações do seu navegador a qualquer momento.
+- **E-mail de contato:** se você escrever para **contato@irenes.com.br**, tratamos seu endereço de e-mail e o conteúdo da mensagem para responder e dar andamento ao assunto. Guardamos a conversa pelo tempo necessário ao atendimento e a eventuais obrigações legais.
+- **Busca interna:** a busca do site funciona no seu próprio navegador (tecnologia Pagefind). Os termos pesquisados não são enviados para nós nem para terceiros.
+- **Registros técnicos do provedor de hospedagem:** como qualquer site, a infraestrutura que hospeda o Irenes gera registros técnicos de acesso (por exemplo, endereço IP, data e hora, páginas solicitadas e tipo de navegador), usados para operar o serviço e para segurança. Esses registros ficam com o provedor de hospedagem, pelos prazos dele.
 
-## 2\. Para que usamos essas informações
+## 3. Cookies e medição
 
-Usamos as informações coletadas para:
+O site pode usar cookies de medição de audiência (Google Tag Manager/Google Analytics) para entender, de forma agregada, quais conteúdos são lidos e quais links são clicados. Isso só acontece em duas condições, ao mesmo tempo:
 
--   Publicar e aprimorar nosso conteúdo sobre beleza, casa e decoração.
--   Responder às mensagens enviadas pelo formulário de contato.
--   Enviar comunicações editoriais, quando você nos autorizar a isso.
--   Analisar o desempenho do site e entender o que é mais relevante para nossas leitoras.
+1. a medição está ativada na configuração do site; e
+2. **você aceita** no banner de consentimento exibido na visita.
 
-Nunca usaremos suas informações para finalidades que você não autorizou.
+Se a medição não estiver ativada, nenhum cookie de medição é criado e nenhum banner é exibido. Se você recusar — ou revogar depois —, as tags de medição não são carregadas (ou param de medir) e os cookies de medição existentes (`_ga`, `_gid`, `_gat` e variações) são apagados do seu navegador.
 
-## 3\. Compartilhamento de dados
+A sua escolha de consentimento fica guardada no seu navegador para não perguntarmos de novo a cada página. Você pode revê-la ou revogá-la a qualquer momento pelo link **"Privacidade e cookies"** no rodapé do site (exibido quando a medição está ativa) ou limpando os dados do site nas configurações do navegador.
 
-Não vendemos, alugamos nem compartilhamos suas informações pessoais com terceiros para fins comerciais ou publicitários. Eventualmente, podemos compartilhá-las com:
+Não usamos cookies para vender dados nem para publicidade direcionada de terceiros.
 
--   **Ferramentas de tecnologia:** plataformas de hospedagem, análise de tráfego e envio de e-mails que utilizamos para operar o site, sempre sob acordos de confidencialidade.
--   **Obrigações legais:** quando exigido por autoridade competente, lei ou ordem judicial.
+## 4. Links externos e links comerciais
 
-## 4\. Por quanto tempo guardamos seus dados
+Artigos podem conter links para outros sites, incluindo links patrocinados ou de afiliado (sinalizados com aviso de transparência no topo do artigo, conforme os [Termos de Serviço](/termos-de-servico/)). Ao clicar, você passa a estar sujeito às práticas de privacidade do site de destino, que podem incluir cookies próprios e parâmetros de origem do clique. Não controlamos essas práticas.
 
-Mantemos suas informações apenas pelo tempo necessário para cumprir as finalidades descritas aqui, ou pelo prazo exigido por lei. Dados enviados pelo formulário de contato são mantidos somente até a conclusão do atendimento.
+## 5. Compartilhamento
 
-## 5\. Seus direitos (LGPD)
+Não vendemos nem alugamos dados pessoais. Dados podem ser tratados por prestadores que operam o site para nós — hospedagem e, quando ativada e consentida, a ferramenta de medição do Google — e compartilhados quando exigido por lei ou ordem de autoridade competente.
 
-A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) garante a você o direito de:
+## 6. Seus direitos (LGPD)
 
--   Saber se tratamos dados seus e quais são eles.
--   Corrigir dados incompletos, inexatos ou desatualizados.
--   Solicitar a exclusão dos seus dados pessoais.
--   Revogar o consentimento que você nos deu, a qualquer momento.
--   Solicitar informações sobre com quem compartilhamos seus dados.
+Você pode, a qualquer momento, pedir pelo e-mail **contato@irenes.com.br**:
 
-Para exercer qualquer um desses direitos, basta entrar em contato pelo e-mail **contato@irenes.com.br**. Responderemos com atenção e no menor prazo possível.
+- confirmação de que tratamos dados seus e acesso a eles;
+- correção de dados incompletos, inexatos ou desatualizados;
+- exclusão de dados tratados com o seu consentimento, observadas as hipóteses legais de conservação;
+- informações sobre compartilhamento dos seus dados;
+- revogação do consentimento de medição (também possível pelo rodapé do site, como descrito acima).
 
-## 6\. Segurança
+Responderemos no menor prazo possível.
 
-Adotamos boas práticas de segurança para proteger suas informações contra acessos não autorizados, perdas ou uso indevido. Ainda assim, nenhuma transmissão de dados pela internet é totalmente isenta de riscos — e somos transparentes sobre isso.
+## 7. Segurança
 
-## 7\. Links externos
+Adotamos boas práticas para proteger os dados tratados, mas nenhuma transmissão pela internet é totalmente isenta de riscos.
 
-Nossos artigos podem incluir links para outras marcas, lojas e sites. Não controlamos o conteúdo dessas páginas e não nos responsabilizamos pelas suas práticas de privacidade. Recomendamos que você consulte as políticas de cada site que visitar.
+## 8. Atualizações desta política
 
-## 8\. Atualizações desta política
+Esta política pode ser atualizada quando o site mudar — por exemplo, se a medição for ativada ou novos recursos forem lançados. A versão vigente é a publicada nesta página, com a data indicada no topo.
 
-Esta política pode ser atualizada sempre que necessário. Quando isso acontecer, publicaremos a nova versão aqui com a data de revisão. Sugerimos que você a releia de tempos em tempos.
+## 9. Contato
 
-## 9\. Fale com a gente
-
-Tem alguma dúvida, sugestão ou solicitação sobre privacidade? Estamos aqui.
-
--   **E-mail:** contato@irenes.com.br
--   **Site:** irenes.com.br
+- **E-mail:** contato@irenes.com.br
+- **Site:** irenes.com.br

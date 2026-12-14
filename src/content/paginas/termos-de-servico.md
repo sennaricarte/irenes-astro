@@ -1,78 +1,57 @@
 ---
 title: "Termos de Serviço"
-description: "Conheça as condições de uso do Irenes e saiba o que esperamos de quem visita nosso site."
+description: "Condições de uso do Irenes: conteúdo editorial, links comerciais e de afiliado, responsabilidade e contato."
 ---
 
-Legal
+Última atualização: 14 de dezembro de 2026
 
-Última atualização: 20 de fevereiro de 2026
+Ao navegar pelo **irenes.com.br**, você concorda com os termos descritos nesta página. Dúvidas podem ser enviadas para **contato@irenes.com.br**.
 
-Bem-vinda ao Irenes. Ao navegar pelo **irenes.com.br**, você concorda com os termos descritos nesta página. Se tiver alguma dúvida, estamos sempre disponíveis pelo e-mail **contato@irenes.com.br**.
+## 1. O que é o Irenes
 
-## 1\. O que é o Irenes
+O Irenes é um portal editorial dedicado a **beleza, casa e decoração**. Publicamos artigos, guias e referências em caráter informativo. Não somos loja, não vendemos produtos ou serviços e não intermediamos transações entre leitores e empresas citadas: qualquer compra ou contratação acontece diretamente no site de destino, sob as condições dele.
 
-O Irenes é um portal editorial independente dedicado a temas de **beleza, casa e decoração**. Aqui você encontra artigos, dicas, referências e inspirações cuidadosamente produzidos para mulheres que valorizam o bem-viver em todas as suas formas.
+## 2. Links comerciais e afiliados
 
-Somos um espaço de conteúdo — não uma loja, não uma plataforma de serviços e não intermediamos nenhum tipo de transação entre leitoras e marcas.
+Parte dos artigos contém **links patrocinados ou de afiliado**. Isso significa que, se você clicar em um desses links e comprar ou contratar algo no site de destino, o Irenes pode receber uma comissão — sem custo extra para você.
 
-## 2\. Uso do conteúdo
+Para deixar isso claro:
 
-Todo o conteúdo publicado no Irenes — textos, fotografias, ilustrações, títulos, identidade visual — é protegido por direitos autorais e pertence ao Irenes ou aos seus colaboradores.
+- artigos com links comerciais exibem um **aviso de transparência** no topo do texto;
+- esses links são marcados tecnicamente como `sponsored`, conforme as diretrizes dos mecanismos de busca;
+- links sem o aviso são indicações editoriais, sem remuneração pelo clique ou pela compra.
 
-Você pode:
+A remuneração por links comerciais não determina nossas recomendações nem garante avaliação positiva de produtos ou serviços citados.
 
--   Ler e salvar os conteúdos para uso pessoal.
--   Compartilhar links dos artigos nas redes sociais, sempre indicando o Irenes como fonte.
+## 3. Conteúdo informativo, não profissional
 
-Não é permitido:
+Nosso conteúdo é elaborado com cuidado, mas tem caráter **informativo e inspiracional**. Ele não substitui a orientação de profissionais habilitados — como médicos, dermatologistas, engenheiros, arquitetos ou técnicos — especialmente em temas de saúde, estética, estrutura, instalações elétricas e hidráulicas e reformas. Antes de executar qualquer procedimento ou obra, consulte um profissional e as regras aplicáveis (condomínio, prefeitura, normas técnicas).
 
--   Reproduzir ou republicar nossos textos e imagens, no todo ou em parte, sem autorização prévia e por escrito.
--   Usar o conteúdo com fins comerciais ou publicitários.
--   Criar materiais derivados a partir do nosso conteúdo sem permissão.
+Preços, prazos, disponibilidade e condições de produtos e serviços citados podem mudar sem aviso. Confira as informações atuais no site de destino antes de decidir.
 
-Para solicitar autorização de uso ou parcerias editoriais, entre em contato pelo e-mail **contato@irenes.com.br**.
+## 4. Uso do conteúdo
 
-## 3\. Responsabilidade sobre o conteúdo
+Textos, imagens e identidade visual publicados no Irenes são protegidos por direitos autorais e pertencem ao Irenes ou aos respectivos detentores.
 
-Nosso conteúdo é elaborado com cuidado e boa-fé, mas tem caráter **informativo e inspiracional**. Não substituímos orientações de profissionais de saúde, estética, arquitetura ou design.
+Você pode ler e salvar os conteúdos para uso pessoal e compartilhar links dos artigos indicando o Irenes como fonte. Não é permitido reproduzir ou republicar textos e imagens, no todo ou em parte, com fins comerciais ou sem autorização prévia por escrito. Pedidos de autorização: **contato@irenes.com.br**.
 
--   Preços e disponibilidade de produtos citados podem variar e se alterar sem aviso.
--   Links para lojas e marcas são indicações editoriais — não nos responsabilizamos pelas experiências de compra nessas plataformas.
--   Decisões tomadas com base em nosso conteúdo são de responsabilidade da leitora.
+## 5. Sites de terceiros
 
-## 4\. Links externos
+Artigos podem indicar produtos, marcas e outros sites. Não controlamos o conteúdo, os preços, as condições comerciais nem as práticas de privacidade desses sites, e não nos responsabilizamos por experiências de compra ou contratação neles. Recomendamos ler os termos e a política de privacidade de cada site visitado.
 
-Nossos artigos frequentemente indicam produtos, marcas e outros sites de conteúdo. Esses links existem para enriquecer a experiência da leitora e não representam endosso formal ou parceria comercial, salvo quando expressamente indicado.
+## 6. Disponibilidade
 
-## 5\. Conduta esperada
+Fazemos o possível para manter o site disponível e as informações atualizadas, mas podem ocorrer indisponibilidades por manutenção ou falhas técnicas, e conteúdos podem ficar desatualizados com o tempo. Não garantimos que todo o conteúdo esteja livre de erros.
 
-O Irenes é um espaço acolhedor. Ao interagir com o site ou com nossas redes sociais, pedimos que você:
+## 7. Alterações destes termos
 
--   Trate as demais pessoas com respeito e empatia.
--   Não publique conteúdo ofensivo, discriminatório ou que viole direitos de terceiros.
--   Não utilize o espaço para spam, autopromoção não autorizada ou disseminação de informações falsas.
+Podemos revisar estes Termos de Serviço a qualquer momento. A versão vigente é a publicada nesta página, com a data de atualização indicada no topo. Continuar usando o site após uma alteração equivale a aceitar a nova versão.
 
-Reservamo-nos o direito de remover conteúdos que violem esses princípios, sem aviso prévio.
+## 8. Lei aplicável
 
-## 6\. Propriedade intelectual
+Estes termos são regidos pelas leis da República Federativa do Brasil.
 
-A marca Irenes, seu logotipo, identidade visual e todo o conteúdo editorial são ativos protegidos pela legislação brasileira de propriedade intelectual. O uso não autorizado sujeita o infrator às penalidades previstas em lei.
+## 9. Contato
 
-## 7\. Disponibilidade do site
-
-Fazemos o possível para manter o Irenes disponível e funcionando bem. Porém, podem ocorrer momentos de indisponibilidade por manutenção, falhas técnicas ou situações fora do nosso controle. Não nos responsabilizamos por eventuais interrupções.
-
-## 8\. Alterações nestes termos
-
-Podemos revisar estes Termos de Serviço a qualquer momento. As alterações passam a valer assim que publicadas nesta página. Continuar usando o site após as mudanças equivale a aceitá-las.
-
-## 9\. Lei aplicável
-
-Estes termos são regidos pelas leis da República Federativa do Brasil. Qualquer disputa será submetida ao foro da Comarca de São Paulo — SP.
-
-## 10\. Fale com a gente
-
-Dúvidas, sugestões ou solicitações? A gente responde.
-
--   **E-mail:** contato@irenes.com.br
--   **Site:** irenes.com.br
+- **E-mail:** contato@irenes.com.br
+- **Site:** irenes.com.br

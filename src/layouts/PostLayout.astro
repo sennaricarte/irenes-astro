@@ -10,6 +10,8 @@ import logo from '../assets/logo.webp';
 import { readingMinutes } from '../lib/reading';
 import { postDate } from '../lib/dates';
 import { sortPosts } from '../lib/sort-posts';
+import { ORGANIZATION_ID } from '../lib/measurement';
+import outboundRel from '../data/outbound-rel.json';
 
 interface Props {
 	entry: CollectionEntry<'posts'>;
@@ -36,6 +38,16 @@ const familyEntry = familySlug
 const familyName = familyEntry?.data.name ?? familySlug;
 const familyHref = familySlug ? `/categoria/${familySlug}/` : undefined;
 const minutes = readingMinutes(entry.body ?? '');
+
+// Disclosure: o artigo contém link patrocinado/de afiliado?
+const outboundMap = outboundRel as Record<string, string>;
+const bodyHrefs = [
+	...(entry.body ?? '').matchAll(/(?<!!)\[(?:\\.|[^\]])*\]\(\s*(https?:\/\/[^)\s]+)/g),
+	...(entry.body ?? '').matchAll(/<a\b[^>]*\shref=["'](https?:\/\/[^"']+)["']/gi),
+].map((match) => match[1]);
+const hasSponsoredLinks = bodyHrefs.some((href) =>
+	(outboundMap[href] ?? '').split(/\s+/).includes('sponsored'),
+);
 
 const tagLinks = tags.map((slug) => {
 	const found = tagEntries.find((item) => item.id === slug || item.data.slug === slug);
@@ -76,8 +88,8 @@ const jsonLd = {
 			...(ogImage ? { image: ogImage } : {}),
 			datePublished: publishedTime,
 			...(modifiedTime ? { dateModified: modifiedTime } : {}),
-			author: { '@type': 'Organization', name: 'Irenes' },
-			publisher: { '@type': 'Organization', name: 'Irenes', url: Astro.site?.href },
+			author: { '@id': ORGANIZATION_ID },
+			publisher: { '@id': ORGANIZATION_ID },
 			mainEntityOfPage: canonical,
 		},
 		{
@@ -152,6 +164,16 @@ const json = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 					</span>
 				</div>
 				{
+					hasSponsoredLinks && (
+						<aside class="mt-6 border border-border bg-secondary p-4 text-sm leading-relaxed text-secondary-foreground" aria-label="Transparência sobre links comerciais">
+							<strong>Transparência:</strong> este artigo contém links patrocinados ou de afiliado. Se você
+							comprar ou contratar algo por meio deles, o Irenes pode receber uma comissão, sem custo extra
+							para você. Saiba mais nos{' '}
+							<a class="font-semibold underline" href="/termos-de-servico/">Termos de Serviço</a>.
+						</aside>
+					)
+				}
+				{
 					heroImage && (
 						<Picture
 							src={heroImage}
@@ -204,12 +226,12 @@ const json = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 					}
 					<ul class="ml-auto flex gap-2">
 						<li>
-							<a class="inline-flex h-9 w-9 items-center justify-center bg-primary text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`} target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no Facebook">
+							<a class="inline-flex h-9 w-9 items-center justify-center bg-primary text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`} target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no Facebook" data-share="facebook">
 								<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
 							</a>
 						</li>
 						<li>
-							<a class="inline-flex h-9 w-9 items-center justify-center bg-primary text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no Twitter">
+							<a class="inline-flex h-9 w-9 items-center justify-center bg-primary text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener noreferrer" aria-label="Compartilhar no Twitter" data-share="twitter">
 								<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
 							</a>
 						</li>
@@ -219,7 +241,7 @@ const json = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 					<Image src={logo} alt="Irenes" format="webp" quality="mid" width={64} height={64} class="h-16 w-16 shrink-0" />
 					<div>
 						<h2 class="font-serif text-xl font-bold">Irenes</h2>
-						<p class="mt-2 text-sm leading-relaxed text-muted-foreground">O nome Irene significa Paz. Em irenes.com.br, celebramos a arte de viver bem e em harmonia, cuidando de você e do ambiente que te cerca.</p>
+						<p class="mt-2 text-sm leading-relaxed text-muted-foreground">Portal editorial de beleza, casa e decoração. <a class="font-semibold underline" href="/sobre/">Conheça o Irenes</a> e como tratamos links comerciais.</p>
 					</div>
 				</div>
 				{

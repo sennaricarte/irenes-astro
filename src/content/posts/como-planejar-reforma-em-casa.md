@@ -63,7 +63,7 @@ Formalize o combinado em contrato. Um documento simples, com escopo, prazo e val
 
 ## Passo 5: confira regras do condomínio e autorizações
 
-Em apartamento, avise o síndico antes de começar. Em condomínios, a norma ABNT NBR 16280 prevê que reformas sejam comunicadas por meio de um plano de reforma, assinado por um responsável técnico. Consulte também o regimento interno, que costuma definir horários de barulho e uso do elevador.
+Em apartamento, fale com o síndico ou com a administradora antes de começar. A ABNT NBR 16280, norma que trata do sistema de gestão de reformas em edificações, prevê um plano de reforma reunindo escopo, cronograma, profissionais envolvidos e registros de responsabilidade técnica (ART ou RRT) — como orienta o [caderno técnico do CAU/RS sobre obras e reformas](https://caurs.gov.br/wp-content/uploads/2025/07/CAURS-Fiscalizacao-Centros-Comerciais.pdf). O que é exigido na prática varia conforme o tipo de intervenção e as regras do condomínio: confirme na convenção e no regimento interno (horários de barulho, uso do elevador, descarte de entulho) e, em caso de dúvida, consulte um responsável técnico — engenheiro ou arquiteto — antes de iniciar a obra.
 
 Para mudanças estruturais, como remover paredes ou alterar fachada, o projeto e a assinatura de um engenheiro ou arquiteto são essenciais. Em casas, verifique na prefeitura se a obra exige alvará ou comunicação. As regras variam por cidade.
 
