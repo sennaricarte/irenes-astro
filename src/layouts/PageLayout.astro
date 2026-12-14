@@ -8,6 +8,8 @@ interface Props {
 }
 
 const { title, description, canonical } = Astro.props;
+// Sufixo de marca no <title> sem duplicar onde o título já cita o Irenes.
+const seoTitle = title.includes('Irenes') ? title : `${title} — Irenes`;
 const json = JSON.stringify({
 	'@context': 'https://schema.org',
 	'@type': 'BreadcrumbList',
@@ -18,7 +20,7 @@ const json = JSON.stringify({
 }).replace(/</g, '\\u003c');
 ---
 
-<BaseLayout title={title} description={description} canonical={canonical} type="website" indexable>
+<BaseLayout title={seoTitle} description={description} canonical={canonical} type="website" indexable>
 	<script slot="jsonld" type="application/ld+json" set:html={json} />
 	<article class="mx-auto w-full max-w-[var(--container-article)] px-4 py-8 md:px-8">
 		<nav aria-label="Breadcrumb">

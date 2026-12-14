@@ -24,7 +24,7 @@
 		"slug": "orcamento",
 		"name": "orçamento",
 		"description": "Artigos sobre orçamento — Dicas e inspirações no Irenes.",
-		"noindex": false,
+		"noindex": true,
 		"originalUrl": "https://irenes.com.br/tag/orcamento"
 	},
 	{
