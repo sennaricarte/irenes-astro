@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/rotina-de-skincare-para-pele-oleosa/rotina-de-skincare-para-pele-oleosa.jpg
-heroAlt: "Rotina de Skincare para Pele Oleosa: Passo a Passo Essencial"
+heroAlt: "Produtos de skincare para pele oleosa"
 originalUrl: "https://irenes.com.br/rotina-de-skincare-para-pele-oleosa"
 ---
 Você já se olhou no espelho e desejou que a oleosidade da sua pele pudesse ser controlada com um simples toque de mágica? A verdade é que, apesar de ser um desafio, cuidar da pele oleosa pode ser uma missão bem-sucedida. Com a rotina certa, você pode conquistar uma cútis mais saudável e radiante.

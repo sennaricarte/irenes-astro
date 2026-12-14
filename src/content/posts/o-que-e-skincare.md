@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:20:50.377+00:00"
 category: "skincare"
 tags: []
 heroImage: ../../assets/posts/o-que-e-skincare/o-que-e-skincare.jpg
-heroAlt: "O Que é Skincare: 5 Passos Para Pele Saudável"
+heroAlt: "Passos básicos de uma rotina de skincare"
 originalUrl: "https://irenes.com.br/o-que-e-skincare"
 ---
 Você já se perguntou por que algumas peles parecem sempre saudáveis, mesmo sem filtro? Skincare é, de forma simples, a prática diária de cuidar da pele com produtos e hábitos que limpam, protegem, hidratam, tratam e previnem problemas, ou seja, é carinho e proteção que evitam ressecamento, acne e sinais de envelhecimento.

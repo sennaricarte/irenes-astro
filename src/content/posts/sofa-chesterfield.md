@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:19:00.94+00:00"
 category: "estilos-de-decoracao"
 tags: []
 heroImage: ../../assets/posts/sofa-chesterfield/sofa-chesterfield.jpg
-heroAlt: "Sofá Chesterfield: O Guia Definitivo para Trazer Elegância e História ao seu Lar"
+heroAlt: "Sofá Chesterfield em sala de estar"
 updatedDate: 2026-11-11
 originalUrl: "https://irenes.com.br/sofa-chesterfield"
 ---

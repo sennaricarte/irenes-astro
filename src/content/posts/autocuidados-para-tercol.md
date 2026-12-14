@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/autocuidados-para-tercol/autocuidados-para-tercol.jpg
-heroAlt: "Autocuidados para Terçol: 5 Passos para Aliviar a Irritação"
+heroAlt: "Cuidados caseiros para aliviar o terçol no olho"
 originalUrl: "https://irenes.com.br/autocuidados-para-tercol"
 noindex: true
 ---

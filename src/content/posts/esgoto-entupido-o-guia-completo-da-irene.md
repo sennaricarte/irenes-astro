@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/esgoto-entupido-o-guia-completo-da-irene/esgoto-entupido.jpg
-heroAlt: "Esgoto Entupido? O Guia Completo da Irene para Solucionar e Prevenir o Caos no Seu Lar!"
+heroAlt: "Esgoto residencial entupido em manutenção"
 originalUrl: "https://irenes.com.br/esgoto-entupido-o-guia-completo-da-irene"
 ---
 Olá, guardiã da beleza e da paz!

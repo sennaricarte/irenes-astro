@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:18:51.29+00:00"
 category: "estilos-de-decoracao"
 tags: []
 heroImage: ../../assets/posts/poltrona-costela-com-puff-em-couro/poltrona-costela-com-puff-em-couro-02.jpg
-heroAlt: "Poltrona Costela com Puff em Couro: O Ícone que une Design e a Paz do seu Lar"
+heroAlt: "Poltrona costela com puff em ambiente de estar"
 originalUrl: "https://irenes.com.br/poltrona-costela-com-puff-em-couro"
 ---
 Se você busca transformar um cantinho da sua casa em um verdadeiro refúgio de tranquilidade, provavelmente já se deparou com as linhas curvas e acolhedoras da **Poltrona Costela**. Mas você sabe por que esse item, especialmente na versão com **puff em couro**, tornou-se o desejo de quem não abre mão do equilíbrio entre estética e conforto?

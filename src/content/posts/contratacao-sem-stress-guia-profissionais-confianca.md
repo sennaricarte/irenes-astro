@@ -7,7 +7,7 @@ category: "casa"
 tags:
   - "orcamento"
 heroImage: ../../assets/posts/contratacao-sem-stress-guia-profissionais-confianca/emergencia-hidraulica.png
-heroAlt: "Contratação Sem Stress: O Guia Para Escolher Profissionais de Confiança Para Sua Casa"
+heroAlt: "Contratação de profissional para serviços em casa"
 originalUrl: "https://irenes.com.br/contratacao-sem-stress-guia-profissionais-confianca"
 updatedDate: 2026-11-11
 ---

@@ -6,7 +6,7 @@ pubDate: "2026-09-23T17:14:04.10558+00:00"
 category: "bem-estar"
 tags: []
 heroImage: ../../assets/posts/massagem-terapeutica-beneficios-tipos/uploads-massagem-terapeutica-capa.jpg
-heroAlt: "Massagem Terapêutica: Benefícios Comprovados, Tipos e Como Escolher a Ideal"
+heroAlt: "Sessão de massagem terapêutica"
 originalUrl: "https://irenes.com.br/massagem-terapeutica-beneficios-tipos"
 noindex: true
 ---

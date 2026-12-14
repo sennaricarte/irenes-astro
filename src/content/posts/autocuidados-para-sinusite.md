@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:20:30.18+00:00"
 category: "bem-estar"
 tags: []
 heroImage: ../../assets/posts/autocuidados-para-sinusite/autocuidados-para-sinusite-01.jpg
-heroAlt: "Autocuidados para sinusite: tratamentos naturais e domésticos que realmente aliviam"
+heroAlt: "Cuidados caseiros para aliviar a congestão da sinusite"
 originalUrl: "https://irenes.com.br/autocuidados-para-sinusite"
 noindex: true
 ---

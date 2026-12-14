@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/como-o-caca-vazamentos-salva-seu-bolso/como-o-caca-vazamentos-salva-seu-bolso-02.jpg
-heroAlt: "Como o Caça Vazamentos Salva Seu Bolso e sua sanidade"
+heroAlt: "Inspeção para localizar vazamento de água em casa"
 originalUrl: "https://irenes.com.br/como-o-caca-vazamentos-salva-seu-bolso"
 ---
 Ei, Irenes! A gente ama falar sobre como deixar a casa linda, organizada e com aquela *vibe* de paz que a gente tanto merece, certo? Mas e quando um inimigo invisível ameaça tudo isso? Estamos falando dele: o **vazamento de água**.

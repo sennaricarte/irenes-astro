@@ -6,7 +6,7 @@ pubDate: "2026-02-20T18:31:49.823+00:00"
 category: "plantas-jardins"
 tags: []
 heroImage: ../../assets/posts/formigas-no-meu-jardim-e-agora/formigas-no-meu-jardim-e-agora-dicas-para-um-jardim-harmonico.jpg
-heroAlt: "Formigas no Meu Jardim, e Agora? Dicas para um Jardim Harmônico"
+heroAlt: "Formigas em jardim residencial"
 originalUrl: "https://irenes.com.br/formigas-no-meu-jardim-e-agora"
 ---
 ## Compreendendo o Papel das Formigas no Jardim

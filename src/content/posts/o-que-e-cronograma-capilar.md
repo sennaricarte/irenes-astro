@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "beleza"
 tags: []
 heroImage: ../../assets/posts/o-que-e-cronograma-capilar/o-que-e-cronograma-capilar-02.jpg
-heroAlt: "O que é Cronograma Capilar e Como Ele Pode Transformar Seus Fios"
+heroAlt: "Cuidados de cronograma capilar para os fios"
 originalUrl: "https://irenes.com.br/o-que-e-cronograma-capilar"
 ---
 Você já ouviu falar em cronograma capilar? Se ainda não, prepare-se para descobrir o segredo que pode transformar seus fios e devolvê-los a vitalidade! Imagine ter cabelos saudáveis, brilhantes e cheios de vida. Parece um sonho, certo? A verdade é que esse programa de cuidados pode ser seu aliado na batalha contra os danos diários.

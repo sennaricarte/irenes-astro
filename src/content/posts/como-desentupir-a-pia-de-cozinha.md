@@ -7,7 +7,7 @@ updatedDate: 2026-02-20
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/como-desentupir-a-pia-de-cozinha/como-desentupir-a-pia-de-cozinha-02.jpg
-heroAlt: "Dicas Práticas de Como Desentupir a Pia de Cozinha: Soluções Rápidas e Eficazes"
+heroAlt: "Pia de cozinha durante o desentupimento"
 originalUrl: "https://irenes.com.br/como-desentupir-a-pia-de-cozinha"
 ---
 Quem nunca passou pela situação de lavar a louça e, de repente, perceber que a água não está indo embora? A pia entupida é um verdadeiro pesadelo na cozinha. Mas calma! Não precisa entrar em pânico nem chamar o encanador imediatamente.

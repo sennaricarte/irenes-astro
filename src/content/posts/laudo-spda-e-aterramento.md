@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:17:17.444+00:00"
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/laudo-spda-e-aterramento/laudo-spda-e-aterramento.jpg
-heroAlt: "Laudo SPDA: O Guia Completo para Garantir a Paz e a Segurança do seu Lar"
+heroAlt: "Para-raios e aterramento de uma edificação"
 originalUrl: "https://irenes.com.br/laudo-spda-e-aterramento"
 ---
 Você já sentiu aquele frio na barriga durante uma tempestade forte, quando os trovões parecem tremer as janelas? No **Irenes**, acreditamos que a sua casa deve ser o seu santuário de paz. E para que essa harmonia seja completa, a segurança técnica é fundamental para que você possa relaxar, sabendo que quem você ama está protegido.

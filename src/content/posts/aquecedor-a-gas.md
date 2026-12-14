@@ -6,7 +6,7 @@ pubDate: "2026-02-20T14:19:13.834+00:00"
 category: "casa"
 tags: []
 heroImage: ../../assets/posts/aquecedor-a-gas/aquecedor-a-gas-02.jpg
-heroAlt: "Aquecedor a Gás: O Segredo para o Banho de Hotel e a Paz no seu Lar"
+heroAlt: "Aquecedor a gás para água quente do banho em casa"
 originalUrl: "https://irenes.com.br/aquecedor-a-gas"
 ---
 Não existe nada mais restaurador do que chegar em casa após um longo dia e se entregar a um banho quente, com pressão de água perfeita e temperatura constante. Se você ainda sofre com chuveiros que esfriam do nada ou que mal soltam água no inverno, o **aquecedor a gás** pode ser a peça que faltava para transformar seu banheiro em um verdadeiro spa particular.

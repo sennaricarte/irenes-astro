@@ -6,7 +6,7 @@ pubDate: "2026-03-14T13:40:11.527+00:00"
 category: "dicas"
 tags: []
 heroImage: ../../assets/posts/aluguel-van-conforto-paz-viagens-eventos-grupo/aluguel-de-van-conforto-e-paz-em-viagens-e-eventos-de-grupo.jpg
-heroAlt: "Aluguel de Van: Conforto e Paz em Viagens e Eventos de Grupo"
+heroAlt: "Van de passageiros para viagens e eventos em grupo"
 originalUrl: "https://irenes.com.br/aluguel-van-conforto-paz-viagens-eventos-grupo"
 ---
 ## O Desafio da Logística em Grupo: Buscando a Paz no Caminho

@@ -6,7 +6,7 @@ pubDate: "2026-04-20T17:49:46.181+00:00"
 category: "skincare"
 tags: []
 heroImage: ../../assets/posts/como-fazer-limpeza-de-pele-em-casa-guia-completo/como-fazer-limpeza-de-pele-em-casa-o-guia-completo-para-uma-pele-radiante.jpg
-heroAlt: "Como Fazer Limpeza de Pele em Casa: O Guia Completo para uma Pele Radiante"
+heroAlt: "Rotina de limpeza de pele feita em casa"
 originalUrl: "https://irenes.com.br/como-fazer-limpeza-de-pele-em-casa-guia-completo"
 ---
 **Resposta rápida: Como fazer limpeza de pele em casa?**
