@@ -12,3 +12,7 @@ Tem sugestões de pauta, dúvidas sobre um guia, encontrou alguma informação d
 [contato@irenes.com.br](mailto:contato@irenes.com.br)
 
 É também por esse endereço que você pode exercer direitos previstos na LGPD, conforme a [Política de Privacidade](/politica-de-privacidade/), e tratar de autorizações de uso de conteúdo, conforme os [Termos de Serviço](/termos-de-servico/).
+
+### Redes sociais
+
+Acompanhe o Irenes no [Pinterest](https://br.pinterest.com/portalirenes/) e no [Instagram](https://www.instagram.com/portalirenes/), sempre como **@portalirenes**.

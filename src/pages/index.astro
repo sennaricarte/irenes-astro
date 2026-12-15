@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { Picture, getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import logo from '../assets/logo.webp';
 import home from '../data/home.json';
 import { sortPosts } from '../lib/sort-posts';
@@ -101,7 +102,7 @@ const json = JSON.stringify({
 			logo: new URL(logoImage.src, Astro.site).href,
 			description: 'O nome Irene significa Paz. Aqui celebramos a arte de viver bem e em harmonia.',
 			email: 'contato@irenes.com.br',
-
+			sameAs: ['https://br.pinterest.com/portalirenes/', 'https://www.instagram.com/portalirenes/'],
 		},
 	],
 }).replace(/</g, '\\u003c');
@@ -226,7 +227,8 @@ const cardSizes = '(min-width: 64rem) 22vw, (min-width: 40rem) 46vw, 100vw';
 					))
 				}
 			</ul>
-
+			<h2 class="mb-4 mt-8 border-b-2 border-primary pb-2 font-serif text-2xl font-bold">Siga o Irenes</h2>
+			<SocialLinks variant="light" />
 		</aside>
 	</section>
 

@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.webp';
+import SocialLinks from './SocialLinks.astro';
 
 interface Props {
 	currentPath: string;
@@ -34,7 +35,7 @@ const navLink = (href: string) =>
 			</svg>
 			contato@irenes.com.br
 		</a>
-
+		<SocialLinks variant="dark" />
 	</div>
 </div>
 <header class="sticky top-0 z-50">

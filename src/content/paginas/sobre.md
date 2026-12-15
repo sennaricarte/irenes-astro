@@ -32,3 +32,5 @@ Preços, prazos e condições citados nos artigos podem mudar sem aviso — conf
 ## Contato
 
 Sugestões de pauta, correções e dúvidas sobre o conteúdo chegam pelo e-mail **[contato@irenes.com.br](mailto:contato@irenes.com.br)**. É também o canal para exercer direitos previstos na LGPD, conforme a [Política de Privacidade](/politica-de-privacidade/).
+
+Os perfis oficiais do portal são **@portalirenes** no [Pinterest](https://br.pinterest.com/portalirenes/) e no [Instagram](https://www.instagram.com/portalirenes/).
