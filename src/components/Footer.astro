@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.webp';
 import { measurementEnabled } from '../lib/measurement';
+import SocialLinks from './SocialLinks.astro';
 
 const year = new Date().getFullYear();
 ---
@@ -43,7 +44,8 @@ const year = new Date().getFullYear();
 						contato@irenes.com.br
 					</a>
 				</p>
-
+				<p class="mb-2 text-sm text-background/80">Siga o Irenes</p>
+				<SocialLinks variant="dark" />
 			</div>
 		</div>
 		<div class="mt-8 flex flex-col items-center justify-between gap-2 border-t border-background/10 pt-6 sm:flex-row">

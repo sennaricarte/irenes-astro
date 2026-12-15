@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import PostCard from './PostCard.astro';
+import SocialLinks from './SocialLinks.astro';
 import home from '../data/home.json';
 import { sortPosts } from '../lib/sort-posts';
 
@@ -53,6 +54,11 @@ const popular = [
 				))
 			}
 		</ul>
+	</section>
+
+	<section class="mt-8" aria-labelledby={`${searchId}-redes`}>
+		<h2 id={`${searchId}-redes`} class="mb-4 border-b-2 border-primary pb-2 font-serif text-xl font-bold">Siga o Irenes</h2>
+		<SocialLinks variant="light" />
 	</section>
 
 	<section class="mt-8" aria-labelledby={`${searchId}-lidos`}>
